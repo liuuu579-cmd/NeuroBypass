@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "stage": 42,
+  "kind": "frozen_router_historical_holdout_recheck",
+  "committed_at_unix": 1797389625.4563298,
+  "planned_run_directory": "/home/liushenyu/test/NeuroBypass/runs/stage42_shared_mlp_20261216_01_holdout",
+  "holdout_input_sha256": "89dd83d133ad2134643884d83889c11188113ef5284343329b48e0cc7a688c78",
+  "source_input_sha256": {
+    "/home/liushenyu/test/NeuroBypass/tools/evaluate_route5_shared_mlp_stage42_holdout_v1.py": "c1e731bde293e1fb6b124aa5cea0e37ea2822b5319e31507b677e1750a136a83",
+    "/home/liushenyu/test/NeuroBypass/tools/measure_route5_shared_mlp_stage42_v3.py": "1e082619d1f79e53ca82c900bf6826a979e2f7853a7d03cbfcc981501aab131d",
+    "/home/liushenyu/test/NeuroBypass/tools/train_route5_shared_mlp_stage42_v1.py": "c8258e7536b4904f974282dce347bcd6a980ac390599d8bcf7b23c2e31e54f65",
+    "/home/liushenyu/test/NeuroBypass/tools/route5_direct_pair_router_v1.py": "a1f158e10401c5dab202849d6b274877d10a27e1eaa4743b3df5d61089b532a3",
+    "/home/liushenyu/test/NeuroBypass/tools/route5_light_router_v1.py": "c3a173e0906a39dfb754933a5b129a648063661bec0989c787f8a0d30018b9ec",
+    "/home/liushenyu/test/NeuroBypass/tools/route5_compact_resident_v1.py": "113a1275fb2d2d57dd6be1bcc0500e880ecff3c05fd08217b6db32bf6110a1e1",
+    "/home/liushenyu/test/NeuroBypass/tools/route5_certified_cache_v1.py": "b3905b6ab09bfa59c4d38e4fcc170d06c60f71cb85cc9462db7f04c513807f91",
+    "/home/liushenyu/test/NeuroBypass/tools/budget_runtime_v3.py": "ebb11139dce6fd41337549230dc450293cec2fc69d777b74967734012cdb5780",
+    "/home/liushenyu/test/NeuroBypass/tools/full_context_core_v1.py": "080b9f352628eec568f2cf50dfa448d07fb75170bdbf50f4f3cb080702b6af68",
+    "/home/liushenyu/test/NeuroBypass/tools/full_context_experiment_v1.py": "68929513ef70844635b1f36cf9dad9944688557d64a3b779d589c200eaaace37",
+    "/home/liushenyu/test/NeuroBypass/tools/run_with_resources_v2.py": "fc4e33b693be76e3543e7963f618fe6d7f4059c782c4279242761eed37891648",
+    "/home/liushenyu/test/NeuroBypass/runs/stage36_expanded_data_20261207_01/private_holdout_inputs.jsonl": "89dd83d133ad2134643884d83889c11188113ef5284343329b48e0cc7a688c78",
+    "/home/liushenyu/test/NeuroBypass/runs/stage36_expanded_data_20261207_01/data_manifest.json": "475d51adfc5eb3f7306829cd2a60f25d350e71f167e132872dd2a4e24c70224e",
+    "/home/liushenyu/test/NeuroBypass/runs/stage36_expanded_data_20261207_01/verification.json": "8d612b79dc4727456a7295b6f330712a82da46e34d066bf74faab8f4deddfd5f",
+    "/home/liushenyu/test/NeuroBypass/runs/stage42_shared_mlp_20261216_01/summary.json": "7f37d01f838fc92be92ae54830be04edd5525a9cff1162d2af26f5885c4192ab",
+    "/home/liushenyu/test/NeuroBypass/runs/stage42_shared_mlp_20261216_01/frozen_policy.json": "450fdc81912356ed40cbfe4b779ba79382fe41df50f3e4060ec01f94486b23ee",
+    "/home/liushenyu/test/NeuroBypass/runs/stage42_shared_mlp_20261216_01/verification.json": "8af2c59de5c93e30e54557254e7819ea33f2ddacb8ca07865431a7469f535c08",
+    "/home/liushenyu/test/NeuroBypass/runs/stage42_shared_mlp_20261216_01_main/private_router.pth": "805be52016ca82c350221fe7a25c6ada8affe397d1ea2574b5d2b960e3ac9a8f",
+    "/home/liushenyu/test/NeuroBypass/runs/stage42_shared_mlp_20261216_01_main/protocol.json": "a35dba8dafee62c54637df2dde8b2f55043501045a4373cd20bbc8d38176e920",
+    "/home/liushenyu/test/NeuroBypass/runs/stage42_shared_mlp_20261216_01_main/verification.json": "38c84e2e93505885e977998c1c6ab3de74a3a56d59b2d69e4ad23723010be47f",
+    "/home/liushenyu/test/NeuroBypass/runs/stage41_fine_20261209_01_labels_main/bank.json": "9ba5220ede0794353687db5ecc3b67f5b182d9369aa62671e4c4e0b8434be885",
+    "/home/liushenyu/test/NeuroBypass/runs/stage41_fine_20261209_01_labels_main/verification.json": "653615f487599df63b83d02cd686cf1676cc08a1ba27eb753f8dfdc4b1591a03",
+    "/home/liushenyu/test/NeuroBypass/runs/stage37_scale_eval_20261207_01_main/summary.json": "7bc4bb9dfe8a45411492de0ac1ce4d20772e8758e1c7bc72215373f955658c7a",
+    "/home/liushenyu/test/NeuroBypass/runs/stage37_scale_eval_20261207_01_main/protocol.json": "592e52553b2d5152aef3f2e7ad548bf8b16931a3adb219aa521a96fde07c384f"
+  },
+  "router_checkpoint_sha256": "805be52016ca82c350221fe7a25c6ada8affe397d1ea2574b5d2b960e3ac9a8f",
+  "router_tensor_sha256": "4c78101e3bdac5629ca4ec365629b4ae8099392127a6bc23f174cd31ac4d3d78",
+  "policy": {
+    "kind": "mlp_policy",
+    "lambda": 0.08
+  },
+  "actions_k": [
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24
+  ],
+  "expected_records": 1536,
+  "expected_task_counts": {
+    "piqa": 512,
+    "hellaswag": 512,
+    "winogrande": 512
+  },
+  "gpu_repeats": 3,
+  "gpu_count": 4,
+  "cpu_count": 42,
+  "selection_or_tuning_on_holdout": false,
+  "prior_use_disclosure": "Stage37 already evaluated this same Stage36 holdout for older frozen routers. Stage42 did not train or tune on these rows; this is a frozen Stage42 policy recheck, not a pristine project-wide independent test.",
+  "holdout_parsed_or_scored_at_freeze": false,
+  "primary_comparison": "real four-GPU full-dataset wall time and paired accuracy vs physical static K12; no policy changes after results."
+}
