@@ -1,0 +1,171 @@
+{
+  "seed": 500582,
+  "methods": [
+    "optimized",
+    "single",
+    "trio",
+    "fixed800"
+  ],
+  "by_length": {
+    "64": {
+      "optimized": {
+        "mean_ms": 21.114467398437494,
+        "median_ms": 21.103212,
+        "saved_ms_vs_teacher": 0.0,
+        "ci95_saved_ms": [
+          0.0,
+          0.0
+        ]
+      },
+      "single": {
+        "mean_ms": 19.0814259609375,
+        "median_ms": 19.063644250000003,
+        "saved_ms_vs_teacher": 2.0330414374999926,
+        "ci95_saved_ms": [
+          2.0147299833984325,
+          2.054071956445305
+        ]
+      },
+      "trio": {
+        "mean_ms": 19.1671227109375,
+        "median_ms": 19.1576755,
+        "saved_ms_vs_teacher": 1.9473446874999922,
+        "ci95_saved_ms": [
+          1.9310043960937628,
+          1.9659661212890582
+        ]
+      },
+      "fixed800": {
+        "mean_ms": 18.6302613203125,
+        "median_ms": 18.605499000000002,
+        "saved_ms_vs_teacher": 2.484206078124995,
+        "ci95_saved_ms": [
+          2.4504137158203165,
+          2.5127116712890536
+        ]
+      }
+    },
+    "128": {
+      "optimized": {
+        "mean_ms": 23.194226124999993,
+        "median_ms": 23.1600215,
+        "saved_ms_vs_teacher": 0.0,
+        "ci95_saved_ms": [
+          0.0,
+          0.0
+        ]
+      },
+      "single": {
+        "mean_ms": 21.167459468750007,
+        "median_ms": 21.1635265,
+        "saved_ms_vs_teacher": 2.026766656249986,
+        "ci95_saved_ms": [
+          1.9903225814453074,
+          2.070093113085938
+        ]
+      },
+      "trio": {
+        "mean_ms": 21.250812226562505,
+        "median_ms": 21.214169750000003,
+        "saved_ms_vs_teacher": 1.9434138984374876,
+        "ci95_saved_ms": [
+          1.91383893984375,
+          1.9785858466796846
+        ]
+      },
+      "fixed800": {
+        "mean_ms": 20.680305164062503,
+        "median_ms": 20.6598215,
+        "saved_ms_vs_teacher": 2.51392096093749,
+        "ci95_saved_ms": [
+          2.4789054484374913,
+          2.555150722460938
+        ]
+      }
+    },
+    "256": {
+      "optimized": {
+        "mean_ms": 39.521698851562505,
+        "median_ms": 39.6098935,
+        "saved_ms_vs_teacher": 0.0,
+        "ci95_saved_ms": [
+          0.0,
+          0.0
+        ]
+      },
+      "single": {
+        "mean_ms": 38.378968257812495,
+        "median_ms": 38.431242749999996,
+        "saved_ms_vs_teacher": 1.1427305937500094,
+        "ci95_saved_ms": [
+          1.0442269083984548,
+          1.2432482564453318
+        ]
+      },
+      "trio": {
+        "mean_ms": 38.31494495312501,
+        "median_ms": 38.375125249999996,
+        "saved_ms_vs_teacher": 1.2067538984374977,
+        "ci95_saved_ms": [
+          1.0916594515625062,
+          1.3191259921875111
+        ]
+      },
+      "fixed800": {
+        "mean_ms": 38.0529440703125,
+        "median_ms": 38.053169499999996,
+        "saved_ms_vs_teacher": 1.4687547812500057,
+        "ci95_saved_ms": [
+          1.3661589339843903,
+          1.5697276175781256
+        ]
+      }
+    },
+    "512": {
+      "optimized": {
+        "mean_ms": 74.97783695312499,
+        "median_ms": 74.97788225,
+        "saved_ms_vs_teacher": 0.0,
+        "ci95_saved_ms": [
+          0.0,
+          0.0
+        ]
+      },
+      "single": {
+        "mean_ms": 74.30288615625001,
+        "median_ms": 74.29431975,
+        "saved_ms_vs_teacher": 0.674950796874981,
+        "ci95_saved_ms": [
+          0.547561925781265,
+          0.8022626310546617
+        ]
+      },
+      "trio": {
+        "mean_ms": 74.269760546875,
+        "median_ms": 74.2884375,
+        "saved_ms_vs_teacher": 0.7080764062499867,
+        "ci95_saved_ms": [
+          0.5362735160156259,
+          0.8729043289062353
+        ]
+      },
+      "fixed800": {
+        "mean_ms": 74.15118425781252,
+        "median_ms": 74.09028675,
+        "saved_ms_vs_teacher": 0.8266526953124753,
+        "ci95_saved_ms": [
+          0.6687857941406381,
+          0.9818784578124865
+        ]
+      }
+    }
+  },
+  "requests_per_policy": 512,
+  "device": "NVIDIA RTX 6000 Ada Generation",
+  "torch": "2.7.1+cu126",
+  "reference_sha256": "e227e6300c813dbf23f81bb6f67c1adbf265670eb8044a5654cfebb112b5c5b4",
+  "program_sha256": "e64a2ff47b93df46dd96e1a135dbf6eb9b530f6c930fdb25b306ce0d8b7ad430",
+  "times_sha256": "315131f41845c658942007abc37c0df24dd965e166d6af0366a5e2ba72255539",
+  "all_routes_and_cache_checked": true,
+  "protocol": "Batch 1. Token IDs already on GPU to greedy first token on host including prompt routing, route binding and prefill. All weights resident FP16 SDPA, FixedRouteSession with fresh KV. 64 prompts per length x 2 rounds. 6 extra warmup per round per length. Randomized within-prompt order. 5000 paired draws per length."
+}

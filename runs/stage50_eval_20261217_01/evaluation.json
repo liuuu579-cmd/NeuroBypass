@@ -1,0 +1,137 @@
+{
+  "orders": [
+    "single",
+    "trio"
+  ],
+  "decisions_sha256": "f9224951e39047a2dce159481ce020e649949ce857405a025d42810bc82c2e45",
+  "checked": 1403,
+  "parameters": {
+    "teacher": 2765976,
+    "single": 255994,
+    "trio": 249870
+  },
+  "timing": {
+    "16": {
+      "original": {
+        "p50_us": 2627.034,
+        "p95_us": 2651.6153,
+        "mean_us": 2628.0708250000002
+      },
+      "optimized": {
+        "p50_us": 2183.3685,
+        "p95_us": 2207.3756,
+        "mean_us": 2185.1324250000007
+      },
+      "single": {
+        "p50_us": 287.8845,
+        "p95_us": 298.15985,
+        "mean_us": 287.9685
+      },
+      "trio": {
+        "p50_us": 359.1315,
+        "p95_us": 370.8749,
+        "mean_us": 358.5711
+      }
+    },
+    "64": {
+      "original": {
+        "p50_us": 2775.25,
+        "p95_us": 2816.0603,
+        "mean_us": 2781.572375
+      },
+      "optimized": {
+        "p50_us": 2251.2290000000003,
+        "p95_us": 2300.1373000000003,
+        "mean_us": 2256.5107583333333
+      },
+      "single": {
+        "p50_us": 294.6075,
+        "p95_us": 304.93104999999997,
+        "mean_us": 294.2334583333333
+      },
+      "trio": {
+        "p50_us": 363.7935,
+        "p95_us": 375.37515,
+        "mean_us": 362.98362499999996
+      }
+    },
+    "128": {
+      "original": {
+        "p50_us": 2690.698,
+        "p95_us": 2715.9120000000003,
+        "mean_us": 2692.2908583333333
+      },
+      "optimized": {
+        "p50_us": 2239.4089999999997,
+        "p95_us": 2268.8099,
+        "mean_us": 2241.270683333333
+      },
+      "single": {
+        "p50_us": 295.776,
+        "p95_us": 307.3122,
+        "mean_us": 295.24120000000005
+      },
+      "trio": {
+        "p50_us": 365.423,
+        "p95_us": 376.5148,
+        "mean_us": 364.31905
+      }
+    },
+    "256": {
+      "original": {
+        "p50_us": 2705.9415,
+        "p95_us": 2741.2455,
+        "mean_us": 2723.4123750000003
+      },
+      "optimized": {
+        "p50_us": 2240.3485,
+        "p95_us": 2262.16065,
+        "mean_us": 2241.7442333333333
+      },
+      "single": {
+        "p50_us": 294.884,
+        "p95_us": 304.8261,
+        "mean_us": 295.215975
+      },
+      "trio": {
+        "p50_us": 363.28,
+        "p95_us": 376.77099999999996,
+        "mean_us": 362.6800916666667
+      }
+    },
+    "512": {
+      "original": {
+        "p50_us": 2686.9605,
+        "p95_us": 2716.6052,
+        "mean_us": 2689.4992416666664
+      },
+      "optimized": {
+        "p50_us": 2235.8540000000003,
+        "p95_us": 2258.13335,
+        "mean_us": 2237.8653
+      },
+      "single": {
+        "p50_us": 295.9185,
+        "p95_us": 306.57285,
+        "mean_us": 295.80880833333333
+      },
+      "trio": {
+        "p50_us": 365.71299999999997,
+        "p95_us": 375.11584999999997,
+        "mean_us": 364.5093166666667
+      }
+    }
+  },
+  "device": "NVIDIA RTX 6000 Ada Generation",
+  "torch": "2.7.1+cu126",
+  "methodology": "Batch 1 FP16 OPT embeddings ready on GPU to chosen index on CPU. 12 warmup and 120 samples per length per model, randomized order each round. No OPT blocks.",
+  "hashes": {
+    "tools/stage50_eval_v1.py": "912e497858568b3b494e605d41e3a55defccac70449aa95042c4de4002356a13",
+    "tools/stage50_data_v1.py": "aeccc4ea5f20ebd76b34233629c155973eea58a9bf8049f501ce9ec21dd00951",
+    "runs/stage50_teacher_20261217_01/distill.json": "8687109bb71f88f6f31b761292811b8c4833dfb5b49f6e6f46c7438a3c248eb2",
+    "runs/stage47_bank_20261217_02_main/complete_summary.json": "17c7a3390cb60cc8aa2d4caabea66944b48eb147b1a7c131c7a1716e0845b6e9",
+    "runs/stage48_frozen_c4_20261217_01_main/done.json": "cbff24e261558364c7bc18c4fe2bb255b9f7279dcb6ed883dab1e9105707e8b7",
+    "runs/stage50_single_20261217_01/fit.json": "0b3d649ee0ef74cd03a40b2b7336f3dcee5ddd83933a322f4ab66d8202d2ea94",
+    "runs/stage50_trio_20261217_01/fit.json": "03094ce2c551e16e08860e1b514fbaa64a829e0c27479a01870ca522e596f651"
+  }
+}

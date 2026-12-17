@@ -1,0 +1,122 @@
+{
+  "seed": 500579,
+  "prompt_lengths": [
+    8,
+    16,
+    32,
+    48,
+    64,
+    128,
+    256,
+    512
+  ],
+  "train": 32768,
+  "validation": 2048,
+  "region": "C4 first 40 percent by byte, longest first. No targets. Last 256 per length for selection.",
+  "counts": {
+    "512": [
+      649,
+      3697,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    "256": [
+      623,
+      3688,
+      0,
+      41,
+      0,
+      0,
+      0,
+      0
+    ],
+    "128": [
+      456,
+      3740,
+      0,
+      156,
+      0,
+      0,
+      0,
+      0
+    ],
+    "64": [
+      448,
+      3618,
+      2,
+      284,
+      0,
+      0,
+      0,
+      0
+    ],
+    "48": [
+      526,
+      3607,
+      0,
+      219,
+      0,
+      0,
+      0,
+      0
+    ],
+    "32": [
+      508,
+      3610,
+      6,
+      228,
+      0,
+      0,
+      0,
+      0
+    ],
+    "16": [
+      749,
+      3473,
+      2,
+      127,
+      1,
+      0,
+      0,
+      0
+    ],
+    "8": [
+      574,
+      3582,
+      12,
+      183,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "replay_prompts": 96,
+  "cache_sha256": "45841d11e7db7523d3d186f037c8344824077466c614fb05b3e8f9bfeb33e17f",
+  "script_sha256": "aeccc4ea5f20ebd76b34233629c155973eea58a9bf8049f501ce9ec21dd00951",
+  "source_protocol": "06ba70a4345c46d0ccf8e3f1a24612b83dee526d30e50d5ecc7b74a0e4d23049",
+  "teachers": {
+    "579": {
+      "path": "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/private_k20_b08_prompt_s579_e008.pth",
+      "sha256": "93859648e0f65cab10ddaeaf52576b4f9a0fb708754f0e36bc46423719c45357",
+      "epoch": 8,
+      "selection_objective": 1.2148005831986666
+    },
+    "580": {
+      "path": "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/private_k20_b08_prompt_s580_e008.pth",
+      "sha256": "b2d30b62e8dc6d315fa2fc211c54729ca25303e9aaa4097ff4c64f5a6ba5578a",
+      "epoch": 8,
+      "selection_objective": 1.2047092765569687
+    },
+    "581": {
+      "path": "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/private_k20_b08_prompt_s581_e004.pth",
+      "sha256": "5974fded092a8b6f8160d7716bd0d2cffa87220b0bff8dab1218181d23629b56",
+      "epoch": 4,
+      "selection_objective": 1.2182001750916243
+    }
+  }
+}
