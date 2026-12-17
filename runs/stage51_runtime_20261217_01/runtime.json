@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "rows": 320,
+  "seed": 510581,
+  "generated": 64,
+  "modes": [
+    "full40",
+    "static20",
+    "trio40",
+    "trio24",
+    "trio20"
+  ],
+  "setup_seconds": {
+    "full40": [
+      9.185055497975554,
+      8.6792441449943
+    ],
+    "static20": [
+      4.514531415014062,
+      4.374003970006015
+    ],
+    "trio40": [
+      9.229030180955306,
+      8.688867524033412
+    ],
+    "trio24": [
+      5.419799087976571,
+      5.210933971044142
+    ],
+    "trio20": [
+      8.532020729035139e-06,
+      8.735980372875929e-06
+    ]
+  },
+  "cold_selective_first_seconds": [
+    4.518777072953526,
+    4.217954955005553
+  ],
+  "block_bytes": 629278720,
+  "union": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18,
+    19,
+    21,
+    22,
+    23,
+    24,
+    26,
+    28,
+    29,
+    30,
+    33,
+    38
+  ],
+  "torch": "2.7.1+cu126",
+  "device": "NVIDIA RTX 6000 Ada Generation",
+  "program_sha256": "d4c589208250356972f83dae453837e82934b53a2aa3d8418b4c3175bfd4cd0f",
+  "trace_sha256": "6d6c79ca906077f7246e9e0a89b3bb95c93cd97034ec7122b1a2d5f6ffa617b9",
+  "all_path_checks": 24,
+  "generated_digests_match": true,
+  "teacher_protocol": "06ba70a4345c46d0ccf8e3f1a24612b83dee526d30e50d5ecc7b74a0e4d23049",
+  "checkpoint": "2351dfb7a4c6361a202fb9472d9bb5a90b2c3e70fcc6b2d65a49b65ab9ba0be4"
+}
