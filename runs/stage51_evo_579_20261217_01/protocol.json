@@ -1,0 +1,37 @@
+{
+  "seed": 579,
+  "config": {
+    "initially_generated": 64,
+    "initial_tokens": 2048,
+    "offspring": 32,
+    "stage_tokens": [
+      2048,
+      32768
+    ],
+    "generations": 266,
+    "calibration_tokens": 131072,
+    "calibration_seed": 510579
+  },
+  "sha256": {
+    "/home/liushenyu/test/NeuroBypass/tools/stage51_evo_v1.py": "65f092b9b008c24ddce2edf3becc5ea44a7de8bebd678e4359d4b5688121d7cf",
+    "/home/liushenyu/test/NeuroBypass/tools/literature_evolution_core_v1.py": "19c1373cdf2ad38edad04dc8a9dea5c1632ec263926d95b9ff2e88cd18f8ed49",
+    "/home/liushenyu/test/NeuroBypass/runs/stage29_literature_20261113_01_main/protocol.json": "b4a6dd3e876aa58e344233e9e929b6031cd67b96a97cc127b105cabde40dae7c",
+    "/home/liushenyu/test/NeuroBypass/runs/stage29_literature_20261113_01_main/private_inputs.jsonl": "e95a6c49cc1e46f0fce19d49590bd460ec33f4a5ed5facadebe9c568be23d0e5",
+    "/home/liushenyu/test/NeuroBypass/runs/stage29_literature_20261113_01_main/private_quality_002.jsonl": "512e374e9c287c9869b72ecdff7cd854ef5ada9acee56c4ceab61eda7871a5a8",
+    "/home/liushenyu/test/NeuroBypass/tools/prompt_fixed_core_v1.py": "b733338d20f9f52599b7c7c7ca76c6e0450dfc25ef38c50d7c51fbb689287f5e",
+    "/home/liushenyu/test/NeuroBypass/tools/evaluate_full_context_four_gpu_v1.py": "322e8eaa49d70edb78dad0f89d0a05b0a073f890a580d58f49cdcd48b39e0691",
+    "/home/liushenyu/test/NeuroBypass/tools/stage50_data_v1.py": "aeccc4ea5f20ebd76b34233629c155973eea58a9bf8049f501ce9ec21dd00951",
+    "/home/liushenyu/opt-13b/pytorch_model-00003-of-00003.bin": "007f25238c4ca86d8185817d32d2b76db006512225921419e7d34d2a24dffd52",
+    "/home/liushenyu/opt-13b/pytorch_model-00002-of-00003.bin": "ebb6aeb30549fc6936b152707b2a436f8d72f5b899d67784abc54ba206f85d69",
+    "/home/liushenyu/opt-13b/pytorch_model-00001-of-00003.bin": "7f92dff6b6debf90135157bfe3663ea87f5dc17fef486e8981259692df3e284c"
+  },
+  "train_hash": "9c07e58ee5892f58b53472f8b26e4a09d871a2213c01c7ffd7235740e4910899",
+  "method": {
+    "paper": "https://arxiv.org/abs/2410.14649",
+    "repository": "https://github.com/IST-DASLab/EvoPress",
+    "revision": "a66a6974e91d27ede9043f07f885709732a9a9b1",
+    "algorithm_source": "evo_drop_search.py",
+    "fitness_source": "src/metrics.py"
+  },
+  "adaptation": "OPT-13B SDPA FP16. 64 contiguous 2048-token chunks, Stage29 calibration TRAIN first then shuffled remaining TRAIN. Protect 0,1. Whole K20."
+}

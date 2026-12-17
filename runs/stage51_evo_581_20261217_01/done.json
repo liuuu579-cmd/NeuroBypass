@@ -1,0 +1,10 @@
+{
+  "quality": {
+    "scored_records": 13893,
+    "computed": 27786,
+    "replays": 4,
+    "sha256": "c2a464ab57b1351f21c37ed25f657f4df19181261101d50d209c319eb9fa1141"
+  },
+  "search_sha256": "55eef523b60a3ce640329d2ef5d8a78981a51a072a44e276b872e87dff65c8aa",
+  "sources_preserved": true
+}
