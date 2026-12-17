@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "seed": 520580,
+  "requests": 768,
+  "rounds": 2,
+  "capacities": [
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "block": 629278720,
+  "forced_checks": 45,
+  "common_decisions": true,
+  "device": "NVIDIA RTX 6000 Ada Generation",
+  "torch": "2.7.1+cu126",
+  "checkpoint": "2351dfb7a4c6361a202fb9472d9bb5a90b2c3e70fcc6b2d65a49b65ab9ba0be4",
+  "trace": "f08fd82aa47981f1d5bce15ae223df45cfadfca577075e0c1f93912989e80630",
+  "programs": {
+    "stage51_runtime_v1.py": "d4c589208250356972f83dae453837e82934b53a2aa3d8418b4c3175bfd4cd0f",
+    "stage52_residency_v1.py": "881817bedde619bf5cb32be3116e6a529d757cb5a1a2fc79ea8a1f7a0be6891f",
+    "stage52_capacity_v1.py": "40162b89b1d7cf0040bc56aea758af22f913e35f134ae2c290e5860892632f66"
+  }
+}
