@@ -1,0 +1,837 @@
+{
+  "stage": 47,
+  "phase": "complete",
+  "records": 13893,
+  "tasks": {
+    "hellaswag": {
+      "task": "hellaswag",
+      "records": 10042,
+      "clusters": 10042,
+      "metric": "accuracy",
+      "delta_unit": "pp",
+      "direction": "Positive delta favors dynamic. Intervals and one-sided p are unadjusted.",
+      "aggregation": "Mean seed fraction correct. Deltas in percentage points.",
+      "metrics": {
+        "dynamic": {
+          "value": 0.42976166766248425
+        },
+        "static256": {
+          "value": 0.42730531766580365
+        },
+        "static800": {
+          "value": 0.442441744672376
+        },
+        "uniform": {
+          "value": 0.41885331607249554
+        },
+        "shuffled": {
+          "value": 0.42978541774286216
+        },
+        "oracle": {
+          "value": 0.589523999203346
+        }
+      },
+      "per_seed": [
+        {
+          "seed_index": 0,
+          "counts": [
+            1248,
+            4674,
+            852,
+            2600,
+            607,
+            18,
+            41,
+            2
+          ],
+          "dynamic": {
+            "value": 0.43069109739095796
+          },
+          "shuffled": {
+            "value": 0.43075514823401934
+          },
+          "delta_vs_shuffled": -0.006405084306138065,
+          "static256": {
+            "rescued": 583,
+            "lost": 549
+          },
+          "static800": {
+            "rescued": 272,
+            "lost": 390
+          }
+        },
+        {
+          "seed_index": 1,
+          "counts": [
+            1836,
+            3197,
+            2750,
+            1747,
+            398,
+            114,
+            0,
+            0
+          ],
+          "dynamic": {
+            "value": 0.42411870145389363
+          },
+          "shuffled": {
+            "value": 0.42592367781269674
+          },
+          "delta_vs_shuffled": -0.1804976358803112,
+          "static256": {
+            "rescued": 501,
+            "lost": 533
+          },
+          "static800": {
+            "rescued": 336,
+            "lost": 520
+          }
+        },
+        {
+          "seed_index": 2,
+          "counts": [
+            2675,
+            4314,
+            51,
+            3002,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dynamic": {
+            "value": 0.4344752041426011
+          },
+          "shuffled": {
+            "value": 0.4326774271818569
+          },
+          "delta_vs_shuffled": 0.17977769607441796,
+          "static256": {
+            "rescued": 506,
+            "lost": 434
+          },
+          "static800": {
+            "rescued": 290,
+            "lost": 370
+          }
+        }
+      ],
+      "per_index": [
+        {
+          "index": 0,
+          "selected_count": 5759,
+          "value": 0.42730531766580365
+        },
+        {
+          "index": 1,
+          "selected_count": 12185,
+          "value": 0.442441744672376
+        },
+        {
+          "index": 2,
+          "selected_count": 3653,
+          "value": 0.40987851025692096
+        },
+        {
+          "index": 3,
+          "selected_count": 7349,
+          "value": 0.42381995618402707
+        },
+        {
+          "index": 4,
+          "selected_count": 1005,
+          "value": 0.4100776737701653
+        },
+        {
+          "index": 5,
+          "selected_count": 132,
+          "value": 0.41505676160127464
+        },
+        {
+          "index": 6,
+          "selected_count": 41,
+          "value": 0.39006174068910576
+        },
+        {
+          "index": 7,
+          "selected_count": 2,
+          "value": 0.43218482374029077
+        }
+      ],
+      "comparisons": {
+        "static256": {
+          "delta": 0.24563499966805957,
+          "ci95": [
+            -0.30870344552879747,
+            0.8066952134369315
+          ]
+        },
+        "static800": {
+          "delta": -1.2680077009891766,
+          "ci95": [
+            -1.7128891986988066,
+            -0.8298479718515266
+          ]
+        },
+        "shuffled": {
+          "delta": -0.0023750080377915594,
+          "ci95": [
+            -0.3071321306253175,
+            0.29386621499391424
+          ]
+        }
+      },
+      "permutation": {
+        "p_one_sided": 0.5164,
+        "repeats": 9999,
+        "at_least_as_good": 5163,
+        "movable_rows": 10042,
+        "null_mean": 0.429789171574662,
+        "joint_across_seeds": true,
+        "unit": "row"
+      },
+      "bootstrap": {
+        "repeats": 5000,
+        "unit": "question",
+        "method": "Paired percentile, route marginals recomputed in every draw, seeds fixed."
+      },
+      "random_seed": 470579
+    },
+    "piqa": {
+      "task": "piqa",
+      "records": 1838,
+      "clusters": 1838,
+      "metric": "accuracy",
+      "delta_unit": "pp",
+      "direction": "Positive delta favors dynamic. Intervals and one-sided p are unadjusted.",
+      "aggregation": "Mean seed fraction correct. Deltas in percentage points.",
+      "metrics": {
+        "dynamic": {
+          "value": 0.6474428726877041
+        },
+        "static256": {
+          "value": 0.6485310119695321
+        },
+        "static800": {
+          "value": 0.6447225244831338
+        },
+        "uniform": {
+          "value": 0.6336371055495102
+        },
+        "shuffled": {
+          "value": 0.6466433448856878
+        },
+        "oracle": {
+          "value": 0.7899891186071817
+        }
+      },
+      "per_seed": [
+        {
+          "seed_index": 0,
+          "counts": [
+            1055,
+            640,
+            73,
+            25,
+            45,
+            0,
+            0,
+            0
+          ],
+          "dynamic": {
+            "value": 0.6474428726877041
+          },
+          "shuffled": {
+            "value": 0.6460643458554207
+          },
+          "delta_vs_shuffled": 0.13785268322833444,
+          "static256": {
+            "rescued": 47,
+            "lost": 49
+          },
+          "static800": {
+            "rescued": 72,
+            "lost": 67
+          }
+        },
+        {
+          "seed_index": 1,
+          "counts": [
+            1439,
+            69,
+            283,
+            3,
+            43,
+            1,
+            0,
+            0
+          ],
+          "dynamic": {
+            "value": 0.64689880304679
+          },
+          "shuffled": {
+            "value": 0.6454740983777372
+          },
+          "delta_vs_shuffled": 0.14247046690528675,
+          "static256": {
+            "rescued": 27,
+            "lost": 30
+          },
+          "static800": {
+            "rescued": 107,
+            "lost": 103
+          }
+        },
+        {
+          "seed_index": 2,
+          "counts": [
+            1779,
+            56,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dynamic": {
+            "value": 0.6479869423286181
+          },
+          "shuffled": {
+            "value": 0.6483915904239007
+          },
+          "delta_vs_shuffled": -0.04046480952826226,
+          "static256": {
+            "rescued": 2,
+            "lost": 3
+          },
+          "static800": {
+            "rescued": 106,
+            "lost": 100
+          }
+        }
+      ],
+      "per_index": [
+        {
+          "index": 0,
+          "selected_count": 4273,
+          "value": 0.6485310119695321
+        },
+        {
+          "index": 1,
+          "selected_count": 765,
+          "value": 0.6447225244831338
+        },
+        {
+          "index": 2,
+          "selected_count": 357,
+          "value": 0.6316648531011969
+        },
+        {
+          "index": 3,
+          "selected_count": 30,
+          "value": 0.6354733405875952
+        },
+        {
+          "index": 4,
+          "selected_count": 88,
+          "value": 0.6365614798694232
+        },
+        {
+          "index": 5,
+          "selected_count": 1,
+          "value": 0.6196953210010882
+        },
+        {
+          "index": 6,
+          "selected_count": 0,
+          "value": 0.6202393906420022
+        },
+        {
+          "index": 7,
+          "selected_count": 0,
+          "value": 0.6322089227421109
+        }
+      ],
+      "comparisons": {
+        "static256": {
+          "delta": -0.10881392818280489,
+          "ci95": [
+            -0.652883569096832,
+            0.41712005803409913
+          ]
+        },
+        "static800": {
+          "delta": 0.2720348204570233,
+          "ci95": [
+            -1.0341857091041105,
+            1.59593761334785
+          ]
+        },
+        "shuffled": {
+          "delta": 0.07995278020163088,
+          "ci95": [
+            -0.35774675640163256,
+            0.5029119171577717
+          ]
+        }
+      },
+      "permutation": {
+        "p_one_sided": 0.377,
+        "repeats": 9999,
+        "at_least_as_good": 3769,
+        "movable_rows": 1838,
+        "null_mean": 0.6466330891340843,
+        "joint_across_seeds": true,
+        "unit": "row"
+      },
+      "bootstrap": {
+        "repeats": 5000,
+        "unit": "question",
+        "method": "Paired percentile, route marginals recomputed in every draw, seeds fixed."
+      },
+      "random_seed": 470579
+    },
+    "winogrande": {
+      "task": "winogrande",
+      "records": 1267,
+      "clusters": 1267,
+      "metric": "accuracy",
+      "delta_unit": "pp",
+      "direction": "Positive delta favors dynamic. Intervals and one-sided p are unadjusted.",
+      "aggregation": "Mean seed fraction correct. Deltas in percentage points.",
+      "metrics": {
+        "dynamic": {
+          "value": 0.526440410418311
+        },
+        "static256": {
+          "value": 0.5430149960536701
+        },
+        "static800": {
+          "value": 0.5359116022099447
+        },
+        "uniform": {
+          "value": 0.5296961325966851
+        },
+        "shuffled": {
+          "value": 0.5343600643456311
+        },
+        "oracle": {
+          "value": 0.914759273875296
+        }
+      },
+      "per_seed": [
+        {
+          "seed_index": 0,
+          "counts": [
+            105,
+            592,
+            42,
+            500,
+            27,
+            0,
+            1,
+            0
+          ],
+          "dynamic": {
+            "value": 0.5217048145224941
+          },
+          "shuffled": {
+            "value": 0.5317185877433908
+          },
+          "delta_vs_shuffled": -1.0013773220896693,
+          "static256": {
+            "rescued": 169,
+            "lost": 196
+          },
+          "static800": {
+            "rescued": 105,
+            "lost": 123
+          }
+        },
+        {
+          "seed_index": 1,
+          "counts": [
+            322,
+            711,
+            79,
+            96,
+            41,
+            18,
+            0,
+            0
+          ],
+          "dynamic": {
+            "value": 0.5217048145224941
+          },
+          "shuffled": {
+            "value": 0.5356929499921821
+          },
+          "delta_vs_shuffled": -1.3988135469688023,
+          "static256": {
+            "rescued": 117,
+            "lost": 144
+          },
+          "static800": {
+            "rescued": 76,
+            "lost": 94
+          }
+        },
+        {
+          "seed_index": 2,
+          "counts": [
+            381,
+            593,
+            2,
+            291,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dynamic": {
+            "value": 0.5359116022099447
+          },
+          "shuffled": {
+            "value": 0.5356686553013196
+          },
+          "delta_vs_shuffled": 0.024294690862514123,
+          "static256": {
+            "rescued": 126,
+            "lost": 135
+          },
+          "static800": {
+            "rescued": 103,
+            "lost": 103
+          }
+        }
+      ],
+      "per_index": [
+        {
+          "index": 0,
+          "selected_count": 808,
+          "value": 0.5430149960536701
+        },
+        {
+          "index": 1,
+          "selected_count": 1896,
+          "value": 0.5359116022099447
+        },
+        {
+          "index": 2,
+          "selected_count": 123,
+          "value": 0.5217048145224941
+        },
+        {
+          "index": 3,
+          "selected_count": 887,
+          "value": 0.5256511444356748
+        },
+        {
+          "index": 4,
+          "selected_count": 68,
+          "value": 0.5240726124704025
+        },
+        {
+          "index": 5,
+          "selected_count": 18,
+          "value": 0.5374901341752171
+        },
+        {
+          "index": 6,
+          "selected_count": 1,
+          "value": 0.5240726124704025
+        },
+        {
+          "index": 7,
+          "selected_count": 0,
+          "value": 0.5256511444356748
+        }
+      ],
+      "comparisons": {
+        "static256": {
+          "delta": -1.6574585635359074,
+          "ci95": [
+            -3.9726387792685984,
+            0.684030518284659
+          ]
+        },
+        "static800": {
+          "delta": -0.9471191791633693,
+          "ci95": [
+            -2.7361220731386715,
+            0.7629571165482648
+          ]
+        },
+        "shuffled": {
+          "delta": -0.7919653927320081,
+          "ci95": [
+            -2.0540688727492076,
+            0.4325342664154965
+          ]
+        }
+      },
+      "permutation": {
+        "p_one_sided": 0.8975,
+        "repeats": 9999,
+        "at_least_as_good": 8974,
+        "movable_rows": 1267,
+        "null_mean": 0.5342679229775148,
+        "joint_across_seeds": true,
+        "unit": "row"
+      },
+      "bootstrap": {
+        "repeats": 5000,
+        "unit": "question",
+        "method": "Paired percentile, route marginals recomputed in every draw, seeds fixed."
+      },
+      "random_seed": 470579
+    },
+    "wikitext_conditional": {
+      "task": "wikitext_conditional",
+      "records": 746,
+      "clusters": 61,
+      "metric": "nll_per_token",
+      "delta_unit": "nll_per_token",
+      "direction": "Positive delta favors dynamic. Intervals and one-sided p are unadjusted.",
+      "aggregation": "Mean seed token-weighted NLL. ppl = exp(value), including for expected shuffled NLL. mean_seed_ppl averages seed PPL as in Stage29.",
+      "metrics": {
+        "dynamic": {
+          "value": 3.9490022494664587,
+          "ppl": 51.883574137254804,
+          "mean_seed_ppl": 51.88614943497916
+        },
+        "static256": {
+          "value": 3.9741389243610907,
+          "ppl": 53.20428426281705
+        },
+        "static800": {
+          "value": 3.9245180952826146,
+          "ppl": 50.62867398226408
+        },
+        "uniform": {
+          "value": 4.014897705674781,
+          "ppl": 55.41762620385764
+        },
+        "shuffled": {
+          "value": 3.9529025219682494,
+          "ppl": 52.086329358034966
+        },
+        "oracle": {
+          "value": 3.8917100041405766,
+          "ppl": 48.994595893493205
+        }
+      },
+      "per_seed": [
+        {
+          "seed_index": 0,
+          "counts": [
+            122,
+            466,
+            8,
+            110,
+            34,
+            0,
+            6,
+            0
+          ],
+          "dynamic": {
+            "value": 3.9443063688078985,
+            "ppl": 51.64050622059434
+          },
+          "shuffled": {
+            "value": 3.9504395085697626,
+            "ppl": 51.958197890483895
+          },
+          "delta_vs_shuffled": 0.006133139761864026
+        },
+        {
+          "seed_index": 1,
+          "counts": [
+            108,
+            539,
+            31,
+            38,
+            26,
+            4,
+            0,
+            0
+          ],
+          "dynamic": {
+            "value": 3.9398579836467085,
+            "ppl": 51.41129953677607
+          },
+          "shuffled": {
+            "value": 3.9437114999936473,
+            "ppl": 51.60979602906479
+          },
+          "delta_vs_shuffled": 0.003853516346938868
+        },
+        {
+          "seed_index": 2,
+          "counts": [
+            599,
+            145,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dynamic": {
+            "value": 3.9628423959447683,
+            "ppl": 52.606642547567084
+          },
+          "shuffled": {
+            "value": 3.9645565573413166,
+            "ppl": 52.69689615595012
+          },
+          "delta_vs_shuffled": 0.0017141613965483415
+        }
+      ],
+      "per_index": [
+        {
+          "index": 0,
+          "selected_count": 829,
+          "value": 3.9741389243610907,
+          "ppl": 53.20428426281705
+        },
+        {
+          "index": 1,
+          "selected_count": 1150,
+          "value": 3.9245180952826146,
+          "ppl": 50.62867398226408
+        },
+        {
+          "index": 2,
+          "selected_count": 39,
+          "value": 4.0211795971683495,
+          "ppl": 55.76684946138219
+        },
+        {
+          "index": 3,
+          "selected_count": 150,
+          "value": 3.997426134174915,
+          "ppl": 54.45780241610969
+        },
+        {
+          "index": 4,
+          "selected_count": 60,
+          "value": 4.024575193728378,
+          "ppl": 55.956533045784745
+        },
+        {
+          "index": 5,
+          "selected_count": 4,
+          "value": 4.072201539782604,
+          "ppl": 58.68602008506353
+        },
+        {
+          "index": 6,
+          "selected_count": 6,
+          "value": 4.105937349323162,
+          "ppl": 60.69961463256628
+        },
+        {
+          "index": 7,
+          "selected_count": 0,
+          "value": 3.999204811577138,
+          "ppl": 54.554751473631086
+        }
+      ],
+      "comparisons": {
+        "static256": {
+          "delta": 0.025136674894632005,
+          "ci95": [
+            0.018063178595759448,
+            0.031333046820697937
+          ]
+        },
+        "static800": {
+          "delta": -0.024484154183844087,
+          "ci95": [
+            -0.03060920761313446,
+            -0.01815851988739048
+          ]
+        },
+        "shuffled": {
+          "delta": 0.0039002725017907025,
+          "ci95": [
+            0.0015542493285489233,
+            0.006316555465126461
+          ]
+        }
+      },
+      "permutation": {
+        "p_one_sided": 0.0003,
+        "repeats": 9999,
+        "at_least_as_good": 2,
+        "movable_rows": 746,
+        "null_mean": 3.9529186021973257,
+        "joint_across_seeds": true,
+        "unit": "row",
+        "article_block_sensitivity": {
+          "p_one_sided": 0.0113,
+          "repeats": 9999,
+          "at_least_as_good": 112,
+          "movable_rows": 483,
+          "null_mean": 3.9508750013544547,
+          "joint_across_seeds": true,
+          "unit": "equal-size articles"
+        },
+        "caveat": "Individual windows in an article are dependent. The row-shuffle p is descriptive. Whole-article shuffles condition on equal window counts."
+      },
+      "bootstrap": {
+        "repeats": 5000,
+        "unit": "article",
+        "method": "Paired percentile, route marginals recomputed in every draw, seeds fixed."
+      },
+      "random_seed": 470579
+    }
+  },
+  "macro_mc": {
+    "static256": {
+      "delta_pp": -0.5068791640168676,
+      "ci95": [
+        -1.327686528625419,
+        0.3023976409137262
+      ]
+    },
+    "static800": {
+      "delta_pp": -0.6476973532318242,
+      "ci95": [
+        -1.3905522210013481,
+        0.0989770169504868
+      ]
+    },
+    "shuffled": {
+      "delta_pp": -0.23812920685603775,
+      "ci95": [
+        -0.702939794015156,
+        0.21672582231264048
+      ]
+    }
+  },
+  "seeds": [
+    579,
+    580,
+    581
+  ],
+  "private_shard_sha256": {
+    "private_pilot_0.jsonl": "0028858ad164625e7daa52e6f910310b170532d530390b3b9dc1b13657bc98fd",
+    "private_pilot_1.jsonl": "0bf754c67b76240afb8a78b26839a56b36919e14248f84686314fc8ac1d57acf",
+    "private_pilot_2.jsonl": "b3e684504be17c4f5df47763a8b09bf8e4a42f8ef9fbb7348f0c04f402209e1a",
+    "private_fixed_0.jsonl": "702eed8c9628285da1e09c09639628f9cc38aed0919f6a5a2d583ae08c1b331a",
+    "private_fixed_1.jsonl": "eb6bf511cb95666ee7802c957dec9ddd4be056fe3d6c16de532b6836f348490d",
+    "private_fixed_2.jsonl": "7b68335257978cd9736dc3f5fc5b8e9ababe3b9231665dd2ef46b5d4b15eb136",
+    "private_complete_0.jsonl": "c40085f9a4c974e08aabcbba72d2db42fa178c8fb1ac2335e5964c04b39ec26a",
+    "private_complete_1.jsonl": "6622f59d570c2755c404a9215ea07d1ec6d6506644cfa0ddd4da6410f4be124f",
+    "private_complete_2.jsonl": "ee8eaeb511fcdc7364b95d23181bed568876ca7cbb6d16e578e086f5560d67c1"
+  },
+  "protocol_sha256": "0762560f9ae9dadcf73280cb905efd1ea1569cd0136ca45f1fb5378f7e596811",
+  "analysis_sha256": "f8c06bc223f536fcb13666537bfb0e7cb7e80f50477fc5841c7208d7559ee2aa",
+  "macro_definition": "Equal task weight, paired bootstrap within task, 5000 replicates, RNG 470581. Positive favors dynamic.",
+  "scope": "Existing Stage29 data, frozen models. No timing experiment."
+}

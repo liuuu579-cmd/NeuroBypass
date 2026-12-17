@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "records": 1536,
+  "source_hashes_preserved": true,
+  "labels_sha256": {
+    "private_labels_000.jsonl": "0f98ae2bd006b25d1a8d93c3e34f43f8995901065ddffb47aec3d3769ac9ae35",
+    "private_labels_001.jsonl": "c4cd63638aee4a0c026ed7a82775f69a727b715b6af878300dc968166f8eefdd",
+    "private_labels_002.jsonl": "5afd14c6306591680f048893f31738c74630107cb428936e589ff18a87ae15b1"
+  },
+  "input_sha256": "1a39accdcf3647aa97f6e7860b99c657bf2c0b61b3c26db06bc8898d31465106",
+  "protocol_sha256": "06ba70a4345c46d0ccf8e3f1a24612b83dee526d30e50d5ecc7b74a0e4d23049"
+}

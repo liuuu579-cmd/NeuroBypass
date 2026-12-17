@@ -1,0 +1,9 @@
+{
+  "source_hashes_preserved": true,
+  "phases": [
+    "pilot",
+    "fixed",
+    "complete"
+  ],
+  "score_replays": 55
+}

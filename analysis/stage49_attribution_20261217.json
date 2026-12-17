@@ -1,0 +1,157 @@
+{
+  "analysis_sha256": "03962c6d7a644edce6aafd42fbe4298e5973193c5e9290acb42f7ab3e09198a4",
+  "parent_sha256": "39f0d25166be9054b56362c777ce522a588352fc8377c5491d673f15ecd152e4",
+  "scope": "Post hoc. Per-route contributions averaged over all documents. Positive favors switching.",
+  "bootstrap_seed": 490580,
+  "bootstrap_replicates": 5000,
+  "routes": {
+    "0": {
+      "documents": 203,
+      "restore": [
+        29
+      ],
+      "skip": [
+        28
+      ],
+      "lower_kl": 102,
+      "higher_kl": 101,
+      "selected_kl_delta": 0.009720117734570809,
+      "mc": {
+        "hellaswag": {
+          "n": 699,
+          "rescued": 29,
+          "lost": 44
+        },
+        "piqa": {
+          "n": 976,
+          "rescued": 54,
+          "lost": 53
+        },
+        "winogrande": {
+          "n": 91,
+          "rescued": 10,
+          "lost": 10
+        }
+      },
+      "by_votes": {
+        "1": {
+          "n": 486,
+          "mean_delta": -0.015080576601587696
+        },
+        "2": {
+          "n": 170,
+          "mean_delta": -0.0055966102025088145
+        },
+        "3": {
+          "n": 203,
+          "mean_delta": 0.009720117734570809
+        }
+      },
+      "kl": {
+        "estimate": 0.0012846249349725742,
+        "ci95": [
+          -0.0012388384762743955,
+          0.003942815740932321
+        ]
+      },
+      "nll": {
+        "estimate": 0.000758527428843081,
+        "ci95": [
+          -0.002225070788214604,
+          0.0036530521446062835
+        ]
+      }
+    },
+    "3": {
+      "documents": 44,
+      "restore": [
+        18,
+        23
+      ],
+      "skip": [
+        22,
+        24
+      ],
+      "lower_kl": 16,
+      "higher_kl": 28,
+      "selected_kl_delta": -0.022337279536507347,
+      "mc": {
+        "hellaswag": {
+          "n": 950,
+          "rescued": 53,
+          "lost": 61
+        },
+        "piqa": {
+          "n": 0,
+          "rescued": 0,
+          "lost": 0
+        },
+        "winogrande": {
+          "n": 56,
+          "rescued": 9,
+          "lost": 11
+        }
+      },
+      "by_votes": {
+        "1": {
+          "n": 178,
+          "mean_delta": -0.029826376545295286
+        },
+        "2": {
+          "n": 95,
+          "mean_delta": -0.022854762014589813
+        },
+        "3": {
+          "n": 44,
+          "mean_delta": -0.022337279536507347
+        }
+      },
+      "kl": {
+        "estimate": -0.0006398699867228667,
+        "ci95": [
+          -0.0014294130553025753,
+          0.00012673144519794726
+        ]
+      },
+      "nll": {
+        "estimate": -0.0006864876874412099,
+        "ci95": [
+          -0.001687770567756767,
+          0.00033693163907931497
+        ]
+      }
+    },
+    "2": {
+      "documents": 0,
+      "restore": [
+        11,
+        18,
+        23,
+        29
+      ],
+      "skip": [
+        12,
+        22,
+        24,
+        28
+      ],
+      "mc": {
+        "hellaswag": {
+          "n": 13,
+          "rescued": 2,
+          "lost": 0
+        },
+        "piqa": {
+          "n": 0,
+          "rescued": 0,
+          "lost": 0
+        },
+        "winogrande": {
+          "n": 0,
+          "rescued": 0,
+          "lost": 0
+        }
+      }
+    }
+  }
+}
