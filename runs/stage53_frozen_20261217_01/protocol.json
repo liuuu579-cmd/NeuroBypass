@@ -1,0 +1,37 @@
+{
+  "hashes": {
+    "/home/liushenyu/test/NeuroBypass/tools/stage53_frozen_v1.py": "31ce5e55591668d73c5ce62ec435ece61ea644479ed631b75b728bcc505e8579",
+    "/home/liushenyu/test/NeuroBypass/analysis/STAGE53_PROTOCOL_20261217.zh-CN.md": "65ff48d3765661fbc53cb672860e1c7b85fb7ee753f6c819bbf9e957cb7695ad",
+    "/home/liushenyu/test/NeuroBypass/runs/stage29_literature_20261113_01_main/private_inputs.jsonl": "e95a6c49cc1e46f0fce19d49590bd460ec33f4a5ed5facadebe9c568be23d0e5",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/k20_b08_bank.json": "6ef8c02e8861149f3658e239a1dd7abec7430872b558861ab665e332958149ec",
+    "/home/liushenyu/test/c4_subset_1024mb.txt": "733eb248beef0b4f0c1ebb5ad3d8015f6032290772a183173f160aea62c749e6",
+    "/home/liushenyu/test/NeuroBypass/runs/stage48_frozen_c4_20261217_01_main/private_inputs.jsonl": "1a39accdcf3647aa97f6e7860b99c657bf2c0b61b3c26db06bc8898d31465106",
+    "/home/liushenyu/test/NeuroBypass/runs/stage50_teacher_20261217_01/distill.json": "8687109bb71f88f6f31b761292811b8c4833dfb5b49f6e6f46c7438a3c248eb2",
+    "/home/liushenyu/test/NeuroBypass/runs/stage50_eval_20261217_01/evaluation.json": "e227e6300c813dbf23f81bb6f67c1adbf265670eb8044a5654cfebb112b5c5b4",
+    "/home/liushenyu/test/NeuroBypass/tools/stage48_frozen_c4_v1.py": "b1f66073f1b0a0fe069b6b6695cf2808dd7a293233a5f8baca4b9a03299a53c8",
+    "/home/liushenyu/test/NeuroBypass/tools/stage50_fit_v1.py": "afb790f9df7df4016c8262d9bd54cd1d3521ef7950bb4463bb570981db935756",
+    "/home/liushenyu/test/NeuroBypass/tools/stage50_eval_v1.py": "912e497858568b3b494e605d41e3a55defccac70449aa95042c4de4002356a13",
+    "/home/liushenyu/test/NeuroBypass/runs/stage50_single_20261217_01/fit.json": "0b3d649ee0ef74cd03a40b2b7336f3dcee5ddd83933a322f4ab66d8202d2ea94",
+    "/home/liushenyu/test/NeuroBypass/runs/stage50_trio_20261217_01/fit.json": "03094ce2c551e16e08860e1b514fbaa64a829e0c27479a01870ca522e596f651",
+    "/home/liushenyu/opt-13b/pytorch_model-00003-of-00003.bin": "007f25238c4ca86d8185817d32d2b76db006512225921419e7d34d2a24dffd52",
+    "/home/liushenyu/opt-13b/pytorch_model-00002-of-00003.bin": "ebb6aeb30549fc6936b152707b2a436f8d72f5b899d67784abc54ba206f85d69",
+    "/home/liushenyu/opt-13b/pytorch_model-00001-of-00003.bin": "7f92dff6b6debf90135157bfe3663ea87f5dc17fef486e8981259692df3e284c"
+  },
+  "prompts": "9465584bf9e907afc4cf444f036cd09d50db0d4894a8629f5d76fe973bbc7767",
+  "sampling": {
+    "seed": 530579,
+    "lo": 859390711,
+    "hi": 956072165,
+    "available": 44983,
+    "rejected": {
+      "length": 7707,
+      "text": 8
+    }
+  },
+  "verified": 8,
+  "original_protocol": "06ba70a4345c46d0ccf8e3f1a24612b83dee526d30e50d5ecc7b74a0e4d23049",
+  "compact": [
+    "be580b8925e98a15f786c7b9b4d6948400d196eb0564bc5befde9d86874160e3",
+    "2351dfb7a4c6361a202fb9472d9bb5a90b2c3e70fcc6b2d65a49b65ab9ba0be4"
+  ]
+}
