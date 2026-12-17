@@ -1,0 +1,1229 @@
+{
+  "stage": 52,
+  "program_sha256": "881817bedde619bf5cb32be3116e6a529d757cb5a1a2fc79ea8a1f7a0be6891f",
+  "teacher_counts": [
+    4533,
+    29015,
+    22,
+    1244,
+    2,
+    0,
+    0,
+    0
+  ],
+  "priority": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8,
+    10,
+    13,
+    15,
+    16,
+    19,
+    21,
+    26,
+    30,
+    33,
+    38,
+    12,
+    22,
+    24,
+    28,
+    29,
+    23,
+    18,
+    11
+  ],
+  "validated_requests": 64,
+  "bytes_per_layer": 629278720,
+  "seed": 520579,
+  "capacities": {
+    "20": {
+      "initial": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8,
+        10,
+        12,
+        13,
+        15,
+        16,
+        19,
+        21,
+        22,
+        24,
+        26,
+        28,
+        30,
+        33,
+        38
+      ],
+      "extra_gib": 0.0,
+      "streams": {
+        "historical": {
+          "n": 13893,
+          "routes": [
+            [
+              0,
+              1661
+            ],
+            [
+              1,
+              11240
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              991
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              9934
+            ],
+            [
+              1,
+              2263
+            ],
+            [
+              2,
+              1542
+            ],
+            [
+              3,
+              153
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "requests_with_load": 3959,
+          "layers": 5810,
+          "average_mib": 250.97081966862808,
+          "max_layers": 4,
+          "shuffled_mib_quantiles": [
+            282.82813111537735,
+            286.04625952593034,
+            288.6553193379759
+          ]
+        },
+        "c4": {
+          "n": 1536,
+          "routes": [
+            [
+              0,
+              173
+            ],
+            [
+              1,
+              1315
+            ],
+            [
+              3,
+              48
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1165
+            ],
+            [
+              1,
+              281
+            ],
+            [
+              2,
+              81
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          "requests_with_load": 371,
+          "layers": 470,
+          "average_mib": 183.63259633382162,
+          "max_layers": 3,
+          "shuffled_mib_quantiles": [
+            187.4810667037964,
+            193.7909952799479,
+            198.47948710123697
+          ]
+        },
+        "hellaswag": {
+          "n": 10042,
+          "routes": [
+            [
+              0,
+              713
+            ],
+            [
+              1,
+              8393
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              935
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              7301
+            ],
+            [
+              1,
+              1128
+            ],
+            [
+              2,
+              1466
+            ],
+            [
+              3,
+              146
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "requests_with_load": 2741,
+          "layers": 4502,
+          "average_mib": 269.0471562406642,
+          "max_layers": 4
+        },
+        "piqa": {
+          "n": 1838,
+          "routes": [
+            [
+              0,
+              778
+            ],
+            [
+              1,
+              1060
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              945
+            ],
+            [
+              1,
+              893
+            ]
+          ],
+          "requests_with_load": 893,
+          "layers": 893,
+          "average_mib": 291.5741943093716,
+          "max_layers": 1
+        },
+        "wikitext_conditional": {
+          "n": 746,
+          "routes": [
+            [
+              0,
+              99
+            ],
+            [
+              1,
+              646
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              603
+            ],
+            [
+              1,
+              141
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "requests_with_load": 143,
+          "layers": 146,
+          "average_mib": 117.45111951239946,
+          "max_layers": 3
+        },
+        "winogrande": {
+          "n": 1267,
+          "routes": [
+            [
+              0,
+              71
+            ],
+            [
+              1,
+              1141
+            ],
+            [
+              3,
+              55
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1086
+            ],
+            [
+              1,
+              101
+            ],
+            [
+              2,
+              75
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "requests_with_load": 181,
+          "layers": 266,
+          "average_mib": 125.99350397099448,
+          "max_layers": 3
+        }
+      }
+    },
+    "21": {
+      "initial": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8,
+        10,
+        12,
+        13,
+        15,
+        16,
+        19,
+        21,
+        22,
+        24,
+        26,
+        28,
+        29,
+        30,
+        33,
+        38
+      ],
+      "extra_gib": 0.5860614776611328,
+      "streams": {
+        "historical": {
+          "n": 13893,
+          "routes": [
+            [
+              0,
+              1661
+            ],
+            [
+              1,
+              11240
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              991
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              11888
+            ],
+            [
+              1,
+              1531
+            ],
+            [
+              2,
+              473
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "requests_with_load": 2005,
+          "layers": 2480,
+          "average_mib": 107.12695917008566,
+          "max_layers": 3,
+          "shuffled_mib_quantiles": [
+            131.05126011216305,
+            133.56312812657453,
+            135.6840691327242
+          ]
+        },
+        "c4": {
+          "n": 1536,
+          "routes": [
+            [
+              0,
+              173
+            ],
+            [
+              1,
+              1315
+            ],
+            [
+              3,
+              48
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1417
+            ],
+            [
+              1,
+              82
+            ],
+            [
+              2,
+              37
+            ]
+          ],
+          "requests_with_load": 119,
+          "layers": 156,
+          "average_mib": 60.95039367675781,
+          "max_layers": 2,
+          "shuffled_mib_quantiles": [
+            61.73180898030599,
+            65.63888549804688,
+            68.76454671223958
+          ]
+        },
+        "hellaswag": {
+          "n": 10042,
+          "routes": [
+            [
+              0,
+              713
+            ],
+            [
+              1,
+              8393
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              935
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              8143
+            ],
+            [
+              1,
+              1456
+            ],
+            [
+              2,
+              442
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "requests_with_load": 1899,
+          "layers": 2343,
+          "average_mib": 140.02165416967486,
+          "max_layers": 3
+        },
+        "piqa": {
+          "n": 1838,
+          "routes": [
+            [
+              0,
+              778
+            ],
+            [
+              1,
+              1060
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1838
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0
+        },
+        "wikitext_conditional": {
+          "n": 746,
+          "routes": [
+            [
+              0,
+              99
+            ],
+            [
+              1,
+              646
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              744
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "requests_with_load": 2,
+          "layers": 4,
+          "average_mib": 3.21783889075067,
+          "max_layers": 2
+        },
+        "winogrande": {
+          "n": 1267,
+          "routes": [
+            [
+              0,
+              71
+            ],
+            [
+              1,
+              1141
+            ],
+            [
+              3,
+              55
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1164
+            ],
+            [
+              1,
+              75
+            ],
+            [
+              2,
+              28
+            ]
+          ],
+          "requests_with_load": 103,
+          "layers": 131,
+          "average_mib": 62.049432406767956,
+          "max_layers": 2
+        }
+      }
+    },
+    "22": {
+      "initial": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8,
+        10,
+        12,
+        13,
+        15,
+        16,
+        19,
+        21,
+        22,
+        23,
+        24,
+        26,
+        28,
+        29,
+        30,
+        33,
+        38
+      ],
+      "extra_gib": 1.1721229553222656,
+      "streams": {
+        "historical": {
+          "n": 13893,
+          "routes": [
+            [
+              0,
+              1661
+            ],
+            [
+              1,
+              11240
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              991
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              13110
+            ],
+            [
+              1,
+              782
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "requests_with_load": 783,
+          "layers": 784,
+          "average_mib": 33.86594193118837,
+          "max_layers": 2,
+          "shuffled_mib_quantiles": [
+            51.617483814634625,
+            53.801059534815195,
+            55.472758454122584
+          ]
+        },
+        "c4": {
+          "n": 1536,
+          "routes": [
+            [
+              0,
+              173
+            ],
+            [
+              1,
+              1315
+            ],
+            [
+              3,
+              48
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1470
+            ],
+            [
+              1,
+              66
+            ]
+          ],
+          "requests_with_load": 66,
+          "layers": 66,
+          "average_mib": 25.786705017089844,
+          "max_layers": 1,
+          "shuffled_mib_quantiles": [
+            26.15787728627523,
+            29.30307388305664,
+            32.44827047983805
+          ]
+        },
+        "hellaswag": {
+          "n": 10042,
+          "routes": [
+            [
+              0,
+              713
+            ],
+            [
+              1,
+              8393
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              935
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              9313
+            ],
+            [
+              1,
+              728
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "requests_with_load": 729,
+          "layers": 730,
+          "average_mib": 43.62603821761103,
+          "max_layers": 2
+        },
+        "piqa": {
+          "n": 1838,
+          "routes": [
+            [
+              0,
+              778
+            ],
+            [
+              1,
+              1060
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1838
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0
+        },
+        "wikitext_conditional": {
+          "n": 746,
+          "routes": [
+            [
+              0,
+              99
+            ],
+            [
+              1,
+              646
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              744
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "requests_with_load": 2,
+          "layers": 2,
+          "average_mib": 1.608919445375335,
+          "max_layers": 1
+        },
+        "winogrande": {
+          "n": 1267,
+          "routes": [
+            [
+              0,
+              71
+            ],
+            [
+              1,
+              1141
+            ],
+            [
+              3,
+              55
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1216
+            ],
+            [
+              1,
+              51
+            ]
+          ],
+          "requests_with_load": 51,
+          "layers": 51,
+          "average_mib": 24.156649257596683,
+          "max_layers": 1
+        }
+      }
+    },
+    "23": {
+      "initial": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8,
+        10,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        26,
+        28,
+        29,
+        30,
+        33,
+        38
+      ],
+      "extra_gib": 1.7581844329833984,
+      "streams": {
+        "historical": {
+          "n": 13893,
+          "routes": [
+            [
+              0,
+              1661
+            ],
+            [
+              1,
+              11240
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              991
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              13891
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "requests_with_load": 2,
+          "layers": 2,
+          "average_mib": 0.08639270900813359,
+          "max_layers": 1,
+          "shuffled_mib_quantiles": [
+            0.08639270900813359,
+            0.08639270900813359,
+            0.08639270900813359
+          ]
+        },
+        "c4": {
+          "n": 1536,
+          "routes": [
+            [
+              0,
+              173
+            ],
+            [
+              1,
+              1315
+            ],
+            [
+              3,
+              48
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1536
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0,
+          "shuffled_mib_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "hellaswag": {
+          "n": 10042,
+          "routes": [
+            [
+              0,
+              713
+            ],
+            [
+              1,
+              8393
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              935
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              10040
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "requests_with_load": 2,
+          "layers": 2,
+          "average_mib": 0.11952339237701654,
+          "max_layers": 1
+        },
+        "piqa": {
+          "n": 1838,
+          "routes": [
+            [
+              0,
+              778
+            ],
+            [
+              1,
+              1060
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1838
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0
+        },
+        "wikitext_conditional": {
+          "n": 746,
+          "routes": [
+            [
+              0,
+              99
+            ],
+            [
+              1,
+              646
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              746
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0
+        },
+        "winogrande": {
+          "n": 1267,
+          "routes": [
+            [
+              0,
+              71
+            ],
+            [
+              1,
+              1141
+            ],
+            [
+              3,
+              55
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1267
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0
+        }
+      }
+    },
+    "24": {
+      "initial": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        26,
+        28,
+        29,
+        30,
+        33,
+        38
+      ],
+      "extra_gib": 2.3442459106445312,
+      "streams": {
+        "historical": {
+          "n": 13893,
+          "routes": [
+            [
+              0,
+              1661
+            ],
+            [
+              1,
+              11240
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              991
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              13893
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0,
+          "shuffled_mib_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "c4": {
+          "n": 1536,
+          "routes": [
+            [
+              0,
+              173
+            ],
+            [
+              1,
+              1315
+            ],
+            [
+              3,
+              48
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1536
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0,
+          "shuffled_mib_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "hellaswag": {
+          "n": 10042,
+          "routes": [
+            [
+              0,
+              713
+            ],
+            [
+              1,
+              8393
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              935
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              10042
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0
+        },
+        "piqa": {
+          "n": 1838,
+          "routes": [
+            [
+              0,
+              778
+            ],
+            [
+              1,
+              1060
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1838
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0
+        },
+        "wikitext_conditional": {
+          "n": 746,
+          "routes": [
+            [
+              0,
+              99
+            ],
+            [
+              1,
+              646
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              746
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0
+        },
+        "winogrande": {
+          "n": 1267,
+          "routes": [
+            [
+              0,
+              71
+            ],
+            [
+              1,
+              1141
+            ],
+            [
+              3,
+              55
+            ]
+          ],
+          "load_histogram": [
+            [
+              0,
+              1267
+            ]
+          ],
+          "requests_with_load": 0,
+          "layers": 0,
+          "average_mib": 0.0,
+          "max_layers": 0
+        }
+      }
+    }
+  },
+  "source_hashes": {
+    "runs/stage50_eval_20261217_01/evaluation.json": "e227e6300c813dbf23f81bb6f67c1adbf265670eb8044a5654cfebb112b5c5b4",
+    "runs/stage51_runtime_20261217_01/runtime.json": "611aa4c86192e96c78f4eb57429f16a91a0d5c09992dced42e6dbe85f34cab14",
+    "runs/stage50_teacher_20261217_01/distill.json": "8687109bb71f88f6f31b761292811b8c4833dfb5b49f6e6f46c7438a3c248eb2",
+    "runs/stage19_parallel_20261112_03_codebook/k20_b08_bank.json": "6ef8c02e8861149f3658e239a1dd7abec7430872b558861ab665e332958149ec",
+    "runs/stage48_frozen_c4_20261217_01_main/protocol.json": "06ba70a4345c46d0ccf8e3f1a24612b83dee526d30e50d5ecc7b74a0e4d23049"
+  }
+}
