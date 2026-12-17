@@ -1,0 +1,28 @@
+{
+  "sha256": "e1f47a03bcca9502bd8a9bec24373fd3a7872002b09eac3aef7a8cdcc0fc6661",
+  "source": {
+    "c4_subset_1024mb.txt": "733eb248beef0b4f0c1ebb5ad3d8015f6032290772a183173f160aea62c749e6",
+    "data_manifest.json": "779d68f6e73f09c61515c6c2529632a7fd6388b77ae3db1b4af6fd79245c3a5b",
+    "private_inputs.jsonl": "9465584bf9e907afc4cf444f036cd09d50db0d4894a8629f5d76fe973bbc7767",
+    "stage54_llama_data_v1.py": "7f0f78752aa45b71a2be88fda318b1f912a004695f220a58f260b67a2a82d00c",
+    "tokenizer.json": "f7b50bcf6d6672eade5e43514d48e9c1e4e63a56aef7b14acdaca94ce93436f7",
+    "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+    "protocol.json": "fd10436a1b315fecd78c611970e48d0a960ddd24109ce7372869147c10f09e5d"
+  },
+  "train_and_dev_lengths": {
+    "128": 316,
+    "256": 216,
+    "512": 161,
+    "64": 139
+  },
+  "calibration_size": 48,
+  "held_lengths": {
+    "512": 256,
+    "256": 256,
+    "128": 256,
+    "64": 256
+  },
+  "unique_documents": 36672,
+  "distill_train": 32768,
+  "distill_dev": 2048
+}
