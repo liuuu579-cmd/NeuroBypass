@@ -1,0 +1,53 @@
+{
+  "stage": 47,
+  "phase": "fixed",
+  "records": 13893,
+  "tasks": {
+    "hellaswag": {
+      "records": 10042,
+      "dynamic": 0.42976166766248425,
+      "static256": 0.42730531766580365,
+      "static800": 0.442441744672376,
+      "metric": "accuracy"
+    },
+    "piqa": {
+      "records": 1838,
+      "dynamic": 0.6474428726877041,
+      "static256": 0.6485310119695321,
+      "static800": 0.6447225244831338,
+      "metric": "accuracy"
+    },
+    "winogrande": {
+      "records": 1267,
+      "dynamic": 0.526440410418311,
+      "static256": 0.5430149960536701,
+      "static800": 0.5359116022099447,
+      "metric": "accuracy"
+    },
+    "wikitext_conditional": {
+      "records": 746,
+      "dynamic": 3.9490022494664587,
+      "static256": 3.97413892436109,
+      "static800": 3.9245180952826164,
+      "metric": "nll_per_token"
+    }
+  },
+  "macro_mc": {},
+  "seeds": [
+    579,
+    580,
+    581
+  ],
+  "private_shard_sha256": {
+    "private_pilot_0.jsonl": "0028858ad164625e7daa52e6f910310b170532d530390b3b9dc1b13657bc98fd",
+    "private_pilot_1.jsonl": "0bf754c67b76240afb8a78b26839a56b36919e14248f84686314fc8ac1d57acf",
+    "private_pilot_2.jsonl": "b3e684504be17c4f5df47763a8b09bf8e4a42f8ef9fbb7348f0c04f402209e1a",
+    "private_fixed_0.jsonl": "702eed8c9628285da1e09c09639628f9cc38aed0919f6a5a2d583ae08c1b331a",
+    "private_fixed_1.jsonl": "eb6bf511cb95666ee7802c957dec9ddd4be056fe3d6c16de532b6836f348490d",
+    "private_fixed_2.jsonl": "7b68335257978cd9736dc3f5fc5b8e9ababe3b9231665dd2ef46b5d4b15eb136"
+  },
+  "protocol_sha256": "0762560f9ae9dadcf73280cb905efd1ea1569cd0136ca45f1fb5378f7e596811",
+  "analysis_sha256": "f8c06bc223f536fcb13666537bfb0e7cb7e80f50477fc5841c7208d7559ee2aa",
+  "macro_definition": "Equal task weight, paired bootstrap within task, 5000 replicates, RNG 470581. Positive favors dynamic.",
+  "scope": "Existing Stage29 data, frozen models. No timing experiment."
+}

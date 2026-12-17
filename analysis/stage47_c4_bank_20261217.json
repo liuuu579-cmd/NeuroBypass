@@ -1,0 +1,592 @@
+{
+  "program": "audit_stage47_c4_bank_v1.py",
+  "program_sha256": "035e35e1b4f49bd9db52a6fed6c682ec125fafe3fbdc9218a9f38253b1542995",
+  "scope": "Historical OPT-13B C4 development, K20 bank8, 32 future-token KL. Selection32 chose epochs. Other68 was previously reviewed. No new inference.",
+  "estimand": "Lower KL is better. Total gain = static256 - dynamic. Preference = static256 - expected random reassignment. Matching = expected random reassignment - dynamic. Oracle takes the lowest KL per document.",
+  "uncertainty": "Paired document percentile bootstrap within each subset with frequencies recomputed on every draw. Fixed checkpoints. Joint seed permutation within subset, lower KL tail. Exploratory, no multiplicity correction.",
+  "bootstrap_draws": 5000,
+  "permutations": 9999,
+  "rng_seed": 470579,
+  "other68": {
+    "documents": 68,
+    "fixed_kl_by_index": [
+      1.4555368747781305,
+      1.3995834825670017,
+      1.4957636848968618,
+      1.4381727514898075,
+      1.4791336918578428,
+      1.4978491961956024,
+      1.4733997697339338,
+      1.4480655622832916
+    ],
+    "static256_kl": 1.4555368747781305,
+    "static800_kl": 1.3995834825670017,
+    "future_known_oracle_kl": 1.2969898230889265,
+    "mean_across_seeds": {
+      "dynamic_kl": {
+        "estimate": 1.4098465676401177,
+        "ci95": [
+          1.3033051206492912,
+          1.5180761534793705
+        ]
+      },
+      "expected_shuffle_kl": {
+        "estimate": 1.4270679324762217,
+        "ci95": [
+          1.3204880863082227,
+          1.5360612769293216
+        ]
+      },
+      "total_gain_vs_static256": {
+        "estimate": 0.04569030713801281,
+        "ci95": [
+          0.023193981987880658,
+          0.06835891380906084
+        ]
+      },
+      "route_preference_gain": {
+        "estimate": 0.028468942301908735,
+        "ci95": [
+          0.009406594826163977,
+          0.049000410336115664
+        ]
+      },
+      "prompt_matching_gain": {
+        "estimate": 0.017221364836104074,
+        "ci95": [
+          0.005264038600632844,
+          0.029168410508784864
+        ]
+      },
+      "gain_vs_static800": {
+        "estimate": -0.01026308507311624,
+        "ci95": [
+          -0.027435707037939665,
+          0.007764523607843168
+        ]
+      },
+      "gap_to_oracle": {
+        "estimate": 0.11285674455119121,
+        "ci95": [
+          0.08960727032493128,
+          0.13868967463426715
+        ]
+      }
+    },
+    "per_seed": [
+      {
+        "seed": 579,
+        "route_counts": [
+          12,
+          42,
+          0,
+          9,
+          4,
+          0,
+          1,
+          0
+        ],
+        "dynamic_kl": {
+          "estimate": 1.3959323667428072,
+          "ci95": [
+            1.2920500583070167,
+            1.5042764708180634
+          ]
+        },
+        "expected_shuffle_kl": {
+          "estimate": 1.4203299715547824,
+          "ci95": [
+            1.3145610706410196,
+            1.5287950217578827
+          ]
+        },
+        "total_gain_vs_static256": {
+          "estimate": 0.059604508035323356,
+          "ci95": [
+            0.031328435899579295,
+            0.08844230753533977
+          ]
+        },
+        "route_preference_gain": {
+          "estimate": 0.035206903223348185,
+          "ci95": [
+            0.011283736877710199,
+            0.0606120983786412
+          ]
+        },
+        "prompt_matching_gain": {
+          "estimate": 0.02439760481197517,
+          "ci95": [
+            0.007325122938539186,
+            0.041826678399692716
+          ]
+        },
+        "gain_vs_static800": {
+          "estimate": 0.0036511158241943065,
+          "ci95": [
+            -0.015147174105924805,
+            0.023422886233996222
+          ]
+        },
+        "gap_to_oracle": {
+          "estimate": 0.09894254365388067,
+          "ci95": [
+            0.07620271277778326,
+            0.12367514904369342
+          ]
+        }
+      },
+      {
+        "seed": 580,
+        "route_counts": [
+          18,
+          40,
+          1,
+          5,
+          4,
+          0,
+          0,
+          0
+        ],
+        "dynamic_kl": {
+          "estimate": 1.4034957745495966,
+          "ci95": [
+            1.297770843216601,
+            1.513147428938571
+          ]
+        },
+        "expected_shuffle_kl": {
+          "estimate": 1.4233259596832895,
+          "ci95": [
+            1.3164295460841904,
+            1.5326097678115982
+          ]
+        },
+        "total_gain_vs_static256": {
+          "estimate": 0.05204110022853392,
+          "ci95": [
+            0.02397119302083464,
+            0.0806269010638492
+          ]
+        },
+        "route_preference_gain": {
+          "estimate": 0.032210915094841086,
+          "ci95": [
+            0.009940091372309556,
+            0.05638406540341239
+          ]
+        },
+        "prompt_matching_gain": {
+          "estimate": 0.019830185133692835,
+          "ci95": [
+            0.0015549570747416257,
+            0.037957316939316324
+          ]
+        },
+        "gain_vs_static800": {
+          "estimate": -0.0039122919825951286,
+          "ci95": [
+            -0.02535269063185239,
+            0.017362192316966712
+          ]
+        },
+        "gap_to_oracle": {
+          "estimate": 0.1065059514606701,
+          "ci95": [
+            0.07920741077293364,
+            0.13861421944902239
+          ]
+        }
+      },
+      {
+        "seed": 581,
+        "route_counts": [
+          42,
+          20,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dynamic_kl": {
+          "estimate": 1.4301115616279494,
+          "ci95": [
+            1.3221002112635798,
+            1.5392850385211845
+          ]
+        },
+        "expected_shuffle_kl": {
+          "estimate": 1.4375478661905936,
+          "ci95": [
+            1.3292175458525037,
+            1.5478572655424057
+          ]
+        },
+        "total_gain_vs_static256": {
+          "estimate": 0.02542531315018115,
+          "ci95": [
+            0.006565065418972727,
+            0.045336247542324945
+          ]
+        },
+        "route_preference_gain": {
+          "estimate": 0.017989008587536937,
+          "ci95": [
+            0.005659021695296125,
+            0.03214160767045521
+          ]
+        },
+        "prompt_matching_gain": {
+          "estimate": 0.007436304562644214,
+          "ci95": [
+            -0.007303452596171556,
+            0.022517213564379072
+          ]
+        },
+        "gain_vs_static800": {
+          "estimate": -0.0305280790609479,
+          "ci95": [
+            -0.05575332595583156,
+            -0.005890071370145603
+          ]
+        },
+        "gap_to_oracle": {
+          "estimate": 0.13312173853902287,
+          "ci95": [
+            0.10494797937572026,
+            0.16333335951408892
+          ]
+        }
+      }
+    ],
+    "prompt_matching_permutation_p_one_sided": 0.0135
+  },
+  "selection32": {
+    "documents": 32,
+    "fixed_kl_by_index": [
+      1.2207472901791334,
+      1.2403753008693457,
+      1.2663222029805183,
+      1.2673372738063335,
+      1.3007279448211193,
+      1.2825219575315714,
+      1.3029565066099167,
+      1.2611553706228733
+    ],
+    "static256_kl": 1.2207472901791334,
+    "static800_kl": 1.2403753008693457,
+    "future_known_oracle_kl": 1.124250415712595,
+    "mean_across_seeds": {
+      "dynamic_kl": {
+        "estimate": 1.2125700116157532,
+        "ci95": [
+          1.1085599014535545,
+          1.317742931796238
+        ]
+      },
+      "expected_shuffle_kl": {
+        "estimate": 1.2401229454553686,
+        "ci95": [
+          1.1369871060019554,
+          1.3455713983896809
+        ]
+      },
+      "total_gain_vs_static256": {
+        "estimate": 0.008177278563380241,
+        "ci95": [
+          -0.0202259152662009,
+          0.03516718219034371
+        ]
+      },
+      "route_preference_gain": {
+        "estimate": -0.019375655276235193,
+        "ci95": [
+          -0.054105951248008446,
+          0.014092744304313459
+        ]
+      },
+      "prompt_matching_gain": {
+        "estimate": 0.027552933839615434,
+        "ci95": [
+          0.0029713066891417844,
+          0.05450683890230721
+        ]
+      },
+      "gain_vs_static800": {
+        "estimate": 0.02780528925359249,
+        "ci95": [
+          -0.008349725138396024,
+          0.07544744722545145
+        ]
+      },
+      "gap_to_oracle": {
+        "estimate": 0.08831959590315819,
+        "ci95": [
+          0.06037541340726117,
+          0.12349074427038431
+        ]
+      }
+    },
+    "per_seed": [
+      {
+        "seed": 579,
+        "route_counts": [
+          5,
+          20,
+          0,
+          4,
+          0,
+          0,
+          3,
+          0
+        ],
+        "dynamic_kl": {
+          "estimate": 1.2148005831986666,
+          "ci95": [
+            1.1141577287577094,
+            1.3161044606938956
+          ]
+        },
+        "expected_shuffle_kl": {
+          "estimate": 1.246545658854302,
+          "ci95": [
+            1.1433223481697496,
+            1.3526633821689757
+          ]
+        },
+        "total_gain_vs_static256": {
+          "estimate": 0.005946706980466843,
+          "ci95": [
+            -0.026145368721336125,
+            0.03553387969732284
+          ]
+        },
+        "route_preference_gain": {
+          "estimate": -0.025798368675168604,
+          "ci95": [
+            -0.06526662521646358,
+            0.01363888716732615
+          ]
+        },
+        "prompt_matching_gain": {
+          "estimate": 0.031745075655635446,
+          "ci95": [
+            -0.006577392407052685,
+            0.07095635879522887
+          ]
+        },
+        "gain_vs_static800": {
+          "estimate": 0.025574717670679092,
+          "ci95": [
+            -0.021884361561387775,
+            0.08224601680412881
+          ]
+        },
+        "gap_to_oracle": {
+          "estimate": 0.09055016748607159,
+          "ci95": [
+            0.060399387823417784,
+            0.1262279903516173
+          ]
+        }
+      },
+      {
+        "seed": 580,
+        "route_counts": [
+          7,
+          19,
+          1,
+          3,
+          1,
+          0,
+          1,
+          0
+        ],
+        "dynamic_kl": {
+          "estimate": 1.2047092765569687,
+          "ci95": [
+            1.0929839984513818,
+            1.324302632547915
+          ]
+        },
+        "expected_shuffle_kl": {
+          "estimate": 1.2432618819875643,
+          "ci95": [
+            1.1380846479252795,
+            1.35120845597703
+          ]
+        },
+        "total_gain_vs_static256": {
+          "estimate": 0.016038013622164726,
+          "ci95": [
+            -0.03248841580934823,
+            0.05576617107726633
+          ]
+        },
+        "route_preference_gain": {
+          "estimate": -0.02251459180843085,
+          "ci95": [
+            -0.06097597092593787,
+            0.014171452063601452
+          ]
+        },
+        "prompt_matching_gain": {
+          "estimate": 0.03855260543059558,
+          "ci95": [
+            0.008054453977092636,
+            0.0717980170156806
+          ]
+        },
+        "gain_vs_static800": {
+          "estimate": 0.035666024312376976,
+          "ci95": [
+            0.003930749045684935,
+            0.07843048833310604
+          ]
+        },
+        "gap_to_oracle": {
+          "estimate": 0.0804588608443737,
+          "ci95": [
+            0.04504692386835814,
+            0.1297286365646869
+          ]
+        }
+      },
+      {
+        "seed": 581,
+        "route_counts": [
+          16,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dynamic_kl": {
+          "estimate": 1.2182001750916243,
+          "ci95": [
+            1.1157702578231692,
+            1.3214518177323042
+          ]
+        },
+        "expected_shuffle_kl": {
+          "estimate": 1.2305612955242395,
+          "ci95": [
+            1.1284100063785445,
+            1.335181692612241
+          ]
+        },
+        "total_gain_vs_static256": {
+          "estimate": 0.0025471150875091553,
+          "ci95": [
+            -0.022371030133217572,
+            0.026770461723208423
+          ]
+        },
+        "route_preference_gain": {
+          "estimate": -0.009814005345106125,
+          "ci95": [
+            -0.038740074163069946,
+            0.015024944004835554
+          ]
+        },
+        "prompt_matching_gain": {
+          "estimate": 0.01236112043261528,
+          "ci95": [
+            -0.01365773413563147,
+            0.03942901653936132
+          ]
+        },
+        "gain_vs_static800": {
+          "estimate": 0.022175125777721405,
+          "ci95": [
+            -0.02059662975370884,
+            0.07607047893106934
+          ]
+        },
+        "gap_to_oracle": {
+          "estimate": 0.09394975937902927,
+          "ci95": [
+            0.0623957026284188,
+            0.13140419078990814
+          ]
+        }
+      }
+    ],
+    "prompt_matching_permutation_p_one_sided": 0.0058
+  },
+  "verification": {
+    "stage29_manifest_sha256": "4be8103248c29e617b44e07b1644503ad6771ad4d639c0dc38be70fe8a1cc89b",
+    "inputs_sha256": {
+      "runs/stage19_parallel_20261112_03_codebook/protocol.json": "fd10436a1b315fecd78c611970e48d0a960ddd24109ce7372869147c10f09e5d",
+      "runs/stage20_codebook_refine_20261112_02_main/protocol.json": "327bb9b22e954758647c9aaac62c2e76af3785cefc823e7785d15dc4e72584b4",
+      "runs/stage19_parallel_20261112_03_codebook/verification.json": "9516dceb77d2f8714dd31f8b8c6eb93ac61a888ff5a49e7c84c680a964c139be",
+      "runs/stage20_codebook_refine_20261112_02_main/verification.json": "7ec804853a5ca2eb1489ff6914c9678f6715827b72cd03cd445482022c162c6c",
+      "runs/stage19_parallel_20261112_03_codebook/k20_b08_bank.json": "6ef8c02e8861149f3658e239a1dd7abec7430872b558861ab665e332958149ec",
+      "runs/stage20_codebook_refine_20261112_02_main/candidate_bank.json": "6ef8c02e8861149f3658e239a1dd7abec7430872b558861ab665e332958149ec",
+      "runs/stage18_deep_swap_pilot_20261112_01_main_k20/candidate_bank.json": "bd41025efe6d42affe591b41743ee4112bae8e7c7d509e04974a7a402491d768",
+      "runs/stage18_deep_swap_pilot_20261112_01_main_k20/private_labels_000.jsonl": "016cf2ec5c41d2cf595e14c6d572c8cdb42d223030e5b80bac651953d2cfbf02",
+      "runs/stage18_deep_swap_pilot_20261112_01_main_k20/private_labels_001.jsonl": "bc1f50f1986527db76a71d1b4310ea59f9d6b6078c824b22e3f5e38f7bf6a7cc",
+      "runs/stage18_deep_swap_pilot_20261112_01_main_k20/private_labels_002.jsonl": "b65cd431746641c1cf259e9aabd0840126c12cdaa2a030711b3f84bfc97961e2",
+      "runs/stage18_deep_swap_pilot_20261112_01_main_k20/private_labels_003.jsonl": "46d97906935b4c3a328103554e75d4fd5322126989c8df5479019159315f1ff6",
+      "runs/stage19_parallel_20261112_03_codebook/private_costs.json": "4352aebe07abfddd6509904fc365ac13dbe09a3797975d79badd8297275fc88c",
+      "runs/stage20_codebook_refine_20261112_02_main/private_labels_000.jsonl": "d920b329334e862b12228c92561e4612da576a0e3c3e83f01093dfba7ad3dd91",
+      "runs/stage20_codebook_refine_20261112_02_main/private_labels_001.jsonl": "2984f100dbda5cc3aa690aa8fb694cf7f851b6667fd71dca0eaedbdd906a5046",
+      "runs/stage20_codebook_refine_20261112_02_main/private_labels_002.jsonl": "efa0d80b092e50ee20d7be71c7c6a57921742778ea3a22d84b1ac5e707f58d60",
+      "runs/stage20_codebook_refine_20261112_02_main/private_labels_003.jsonl": "78eb41f0bf03de53464c791b50ae4ae07fafe591dba9832cc77b904c2d103af4",
+      "runs/stage20_codebook_refine_20261112_02_main/private_labels_004.jsonl": "26fbb4c2406fe1d14050f08a0b96af15cd64ed101388af6907e5a19081f237e5",
+      "runs/stage20_codebook_refine_20261112_02_main/private_labels_005.jsonl": "ef39a680240aacf83d66814668df9d26d50c2f1ef35e3d1aa5ca92dffce6ea03",
+      "runs/stage20_codebook_refine_20261112_02_main/static_controls.json": "6898970b134ca1d2a0db5715f12f2c76f10728751eb1178daa9283abb97c54fe",
+      "runs/stage19_parallel_20261112_03_codebook/k20_b08_prompt_s579_fit.json": "279c430cf9637b2e04b46c1a084fc7a4ed4637e109044ea0d1221fb20106b87e",
+      "runs/stage19_parallel_20261112_03_codebook/k20_b08_constant_s579_fit.json": "de8461c68b2d1e6754b5ba3e4503089fcf1af911486c2941c60c7cf1ce04f7c7",
+      "runs/stage19_parallel_20261112_03_codebook/k20_b08_prompt_s580_fit.json": "30b5124bf01c0643a682156d94c96404d8949423acb3d291a21410d96d64045b",
+      "runs/stage19_parallel_20261112_03_codebook/k20_b08_constant_s580_fit.json": "c6e5b17f2223f0f49f2dadd948d7576ff894a852939b1bf690b691cb19cd5f80",
+      "runs/stage19_parallel_20261112_03_codebook/k20_b08_prompt_s581_fit.json": "f60fc23deee25edef9d9d36e2b2403dcf0ac96af87e3b855a5a863ecad995bf8",
+      "runs/stage19_parallel_20261112_03_codebook/k20_b08_constant_s581_fit.json": "86ab3f635e6f097b37882224a9875f099484e54a5aff1e9d8cd24c00d885e8c2",
+      "runs/stage19_parallel_20261112_03_codebook/private_quality_000.jsonl": "2f569baa6501a18953c822e698ebf11a1c36fb8f80efbe43e4563b95ea5e8f5a",
+      "runs/stage19_parallel_20261112_03_codebook/private_quality_001.jsonl": "5cf849fa6280f6ce5041a59a75e898696b05f3538d3c7bd9944b590725672707",
+      "runs/stage19_parallel_20261112_03_codebook/private_quality_002.jsonl": "297a338681b1bcdbde9311046063fafb6729f175004df84c9aec50bc2b789f53",
+      "runs/stage20_codebook_refine_20261112_02_main/private_quality_000.jsonl": "6037a0f9b1de623a7557a4a4651f5a4da6915c6cb6ed01a852aa300e08c2e6df",
+      "runs/stage20_codebook_refine_20261112_02_main/private_quality_001.jsonl": "7fe862cfedeb451f4b9a49e40c52102ad50537597104c1b072a6bc9a819ffcba",
+      "runs/stage20_codebook_refine_20261112_02_main/private_quality_002.jsonl": "a1492ccef50cb6563354866241df4c3e18615623ea751b8e884184e7be1bd191",
+      "runs/stage20_codebook_refine_20261112_02_main/private_quality_003.jsonl": "9ebff138ead75704e4c811b555365aabed178a09737c7e15b238597d8c562307",
+      "runs/stage20_codebook_refine_20261112_02_main/private_quality_004.jsonl": "6f8db2faa194bca11c8e2d71edd1e5e579cc97daab104c5715930d684e14a6cf",
+      "runs/stage20_codebook_refine_20261112_02_main/private_quality_005.jsonl": "fd726f25cf220e4868a80c3ed1fcaa82fa87bbd6d54f4db1cf9cfcc6af16fcbd"
+    },
+    "checkpoints": {
+      "prompt_579": {
+        "sha256": "93859648e0f65cab10ddaeaf52576b4f9a0fb708754f0e36bc46423719c45357",
+        "epoch": 8
+      },
+      "constant_579": {
+        "sha256": "03b2cc6e6fd5c4e0da4e8690008ee8793e9c6442534e4a33469acc5c6266984e",
+        "epoch": 0
+      },
+      "prompt_580": {
+        "sha256": "b2d30b62e8dc6d315fa2fc211c54729ca25303e9aaa4097ff4c64f5a6ba5578a",
+        "epoch": 8
+      },
+      "constant_580": {
+        "sha256": "123d076e1db9ce8ab8e1671ffc61ada275ca89fc79f41d42b568d8b326ae3282",
+        "epoch": 0
+      },
+      "prompt_581": {
+        "sha256": "5974fded092a8b6f8160d7716bd0d2cffa87220b0bff8dab1218181d23629b56",
+        "epoch": 4
+      },
+      "constant_581": {
+        "sha256": "ac99f3780ede39ab42db643410cd87bc139cd9eb8ba46e1f75903b84857821d0",
+        "epoch": 0
+      }
+    },
+    "stage19_kl_rows": 700,
+    "max_absolute_kl_error": 2.3189932107925415e-07,
+    "stage20_prompt_replay_rows": 300,
+    "train256_greedy_bank_rebuilt": true,
+    "constant_equals_route0_on_dev": true
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "stage": 47,
+  "probe": false,
+  "model": "/home/liushenyu/opt-13b",
+  "seeds": [
+    579,
+    580,
+    581
+  ],
+  "tasks": [
+    "hellaswag",
+    "piqa",
+    "winogrande",
+    "wikitext_conditional"
+  ],
+  "source_sha256": {
+    "/home/liushenyu/test/NeuroBypass/tools/stage47_complete_bank_v1.py": "54f33a0207c9200416cf9ece3c98ee01fb7557b43a61714917d96ef4fdeb6e63",
+    "/home/liushenyu/test/NeuroBypass/tools/stage47_bank_stats_v1.py": "d67bfe143b371ff45f66774c221229cb0008ef6c1ea100f486e0150a271dc266",
+    "/home/liushenyu/test/NeuroBypass/tools/prompt_permutation_core_v1.py": "56fab96bcd8f9dd1e33214b9b55b98aa4f505a25c7a01a1a7c6437b43f853fea",
+    "/home/liushenyu/test/NeuroBypass/tools/deep_swap_core_v1.py": "ddc9713b659c02f747e291c6044a7f86f5fb055cbc13f04688ddff1d220840fe",
+    "/home/liushenyu/test/NeuroBypass/runs/stage29_literature_20261113_01_main/protocol.json": "b4a6dd3e876aa58e344233e9e929b6031cd67b96a97cc127b105cabde40dae7c",
+    "/home/liushenyu/test/NeuroBypass/runs/stage29_literature_20261113_01_main/summary.json": "333b42915fc29baa07656aef1a6be38a8a521443b7605b2d21f40faf4f48fe7f",
+    "/home/liushenyu/test/NeuroBypass/runs/stage29_literature_20261113_01_main/evidence_hashes.json": "995cb0303a7fc0cbb84cff28c65beb1006abae45698be13504b0a6a308574894",
+    "/home/liushenyu/test/NeuroBypass/runs/stage29_literature_20261113_01_main/data_manifest.json": "1b911472f57e09487e4719825da501c9309c1d5d64f4d971aef91314614bd0af",
+    "/home/liushenyu/test/NeuroBypass/runs/stage29_literature_20261113_01_main/verification.json": "3c7750296dba0d6a1ab598a83b3030591d93f541128499432d7eec6d06b7e0ae",
+    "/home/liushenyu/test/NeuroBypass/runs/stage29_literature_20261113_01_main/private_quality_002.jsonl": "512e374e9c287c9869b72ecdff7cd854ef5ada9acee56c4ceab61eda7871a5a8",
+    "/home/liushenyu/test/NeuroBypass/runs/stage29_literature_20261113_01_main/private_inputs.jsonl": "e95a6c49cc1e46f0fce19d49590bd460ec33f4a5ed5facadebe9c568be23d0e5",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/k20_b08_bank.json": "6ef8c02e8861149f3658e239a1dd7abec7430872b558861ab665e332958149ec",
+    "/home/liushenyu/test/NeuroBypass/runs/stage20_codebook_refine_20261112_02_main/static_controls.json": "6898970b134ca1d2a0db5715f12f2c76f10728751eb1178daa9283abb97c54fe",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/protocol.json": "fd10436a1b315fecd78c611970e48d0a960ddd24109ce7372869147c10f09e5d",
+    "/home/liushenyu/opt-13b/config.json": "2c94ede930d5788e00573e671da80cc836bf7006c03c69696fd0f9a9dbc5e14f",
+    "/home/liushenyu/opt-13b/pytorch_model.bin.index.json": "fe987e6b9484cddbc33d037442860b11711c5e00af46fbb62df7b6999f05200d",
+    "/home/liushenyu/test/NeuroBypass/tools/run_literature_comparison_four_gpu_v2.py": "b180ccbb71b8fc5a45352460c37933c0303546823280c75a6c9cac665033da1f",
+    "/home/liushenyu/test/NeuroBypass/tools/literature_evolution_core_v1.py": "19c1373cdf2ad38edad04dc8a9dea5c1632ec263926d95b9ff2e88cd18f8ed49",
+    "/home/liushenyu/test/NeuroBypass/tools/evaluate_full_context_four_gpu_v1.py": "322e8eaa49d70edb78dad0f89d0a05b0a073f890a580d58f49cdcd48b39e0691",
+    "/home/liushenyu/test/NeuroBypass/tools/full_context_core_v1.py": "080b9f352628eec568f2cf50dfa448d07fb75170bdbf50f4f3cb080702b6af68",
+    "/home/liushenyu/test/NeuroBypass/tools/prompt_fixed_core_v1.py": "b733338d20f9f52599b7c7c7ca76c6e0450dfc25ef38c50d7c51fbb689287f5e",
+    "/home/liushenyu/test/NeuroBypass/tools/adaptive_choice_core_v3.py": "d53b4560932d7ec1aa6180062e40c0edf7a1c806102738f408ffb192b8bba074",
+    "/home/liushenyu/test/NeuroBypass/runs/stage20_codebook_refine_20261112_02_main/candidate_bank.json": "6ef8c02e8861149f3658e239a1dd7abec7430872b558861ab665e332958149ec",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/k20_b08_constant_s579_fit.json": "de8461c68b2d1e6754b5ba3e4503089fcf1af911486c2941c60c7cf1ce04f7c7",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/private_k20_b08_constant_s579_e000.pth": "03b2cc6e6fd5c4e0da4e8690008ee8793e9c6442534e4a33469acc5c6266984e",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/k20_b08_prompt_s579_fit.json": "279c430cf9637b2e04b46c1a084fc7a4ed4637e109044ea0d1221fb20106b87e",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/private_k20_b08_prompt_s579_e008.pth": "93859648e0f65cab10ddaeaf52576b4f9a0fb708754f0e36bc46423719c45357",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/k20_b08_constant_s580_fit.json": "c6e5b17f2223f0f49f2dadd948d7576ff894a852939b1bf690b691cb19cd5f80",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/private_k20_b08_constant_s580_e000.pth": "123d076e1db9ce8ab8e1671ffc61ada275ca89fc79f41d42b568d8b326ae3282",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/k20_b08_prompt_s580_fit.json": "30b5124bf01c0643a682156d94c96404d8949423acb3d291a21410d96d64045b",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/private_k20_b08_prompt_s580_e008.pth": "b2d30b62e8dc6d315fa2fc211c54729ca25303e9aaa4097ff4c64f5a6ba5578a",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/k20_b08_constant_s581_fit.json": "86ab3f635e6f097b37882224a9875f099484e54a5aff1e9d8cd24c00d885e8c2",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/private_k20_b08_constant_s581_e000.pth": "ac99f3780ede39ab42db643410cd87bc139cd9eb8ba46e1f75903b84857821d0",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/k20_b08_prompt_s581_fit.json": "f60fc23deee25edef9d9d36e2b2403dcf0ac96af87e3b855a5a863ecad995bf8",
+    "/home/liushenyu/test/NeuroBypass/runs/stage19_parallel_20261112_03_codebook/private_k20_b08_prompt_s581_e004.pth": "5974fded092a8b6f8160d7716bd0d2cffa87220b0bff8dab1218181d23629b56"
+  },
+  "reused_cells": 30314,
+  "records": 13893,
+  "new_cells": {
+    "pilot": 4329,
+    "fixed": 7298,
+    "complete": 69203
+  },
+  "phases": [
+    "pilot",
+    "fixed",
+    "complete"
+  ],
+  "pilot_seed": 470579,
+  "pilot_records": 740,
+  "controls": "index 0 TRAIN256 equals all constant checkpoints; index 1 TRAIN800",
+  "primary": "Macro mean over three MC tasks of dynamic minus expected within-task shuffled accuracy. Secondary paired per-task CIs and static controls. No checkpoint tuning.",
+  "scope": "Historical Stage29 development populations. Conditional Wiki NLL. No timing claims."
+}

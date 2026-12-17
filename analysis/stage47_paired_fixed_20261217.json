@@ -1,0 +1,591 @@
+{
+  "stage": 47,
+  "phase": "fixed",
+  "records": 13893,
+  "tasks": {
+    "hellaswag": {
+      "metric": "accuracy",
+      "contrast_unit": "percentage_points",
+      "methods": {
+        "dynamic": {
+          "value": 0.42976166766248464,
+          "ci95": [
+            0.4202333532496847,
+            0.43879207329217285
+          ]
+        },
+        "static256": {
+          "value": 0.42730531766580365,
+          "ci95": [
+            0.41754381597291373,
+            0.4371639115714001
+          ]
+        },
+        "static800": {
+          "value": 0.442441744672376,
+          "ci95": [
+            0.43228440549691294,
+            0.45210117506472813
+          ]
+        },
+        "evo64": {
+          "value": 0.4195047467303987,
+          "ci95": [
+            0.41057558255327625,
+            0.4282687711611234
+          ]
+        }
+      },
+      "contrasts": {
+        "dynamic_vs_static256": {
+          "value": 0.24563499966809843,
+          "ci95": [
+            -0.32861979685320786,
+            0.8066122286397137
+          ]
+        },
+        "dynamic_vs_static800": {
+          "value": -1.2680077009891377,
+          "ci95": [
+            -1.6996116311491734,
+            -0.8398061475137829
+          ]
+        },
+        "dynamic_vs_evo64": {
+          "value": 1.0256920932085911,
+          "ci95": [
+            0.47450707030471223,
+            1.5733917546305487
+          ]
+        },
+        "static256_vs_static800": {
+          "value": -1.5136427006572362,
+          "ci95": [
+            -2.1907986456881137,
+            -0.8464449312885869
+          ]
+        },
+        "static256_vs_evo64": {
+          "value": 0.7800570935404927,
+          "ci95": [
+            0.12281749983402701,
+            1.4240191196972785
+          ]
+        },
+        "static800_vs_evo64": {
+          "value": 2.293699794197729,
+          "ci95": [
+            1.7061674301268035,
+            2.9044679014804506
+          ]
+        }
+      },
+      "records": 10042,
+      "clusters": 10042,
+      "vs_static256": {
+        "dynamic": {
+          "rescued_by_seed": [
+            583,
+            501,
+            506
+          ],
+          "lost_by_seed": [
+            549,
+            533,
+            434
+          ],
+          "mean_rescued": 530.0,
+          "mean_lost": 505.3333333333333
+        },
+        "static800": {
+          "rescued_by_seed": [
+            654
+          ],
+          "lost_by_seed": [
+            502
+          ],
+          "mean_rescued": 654.0,
+          "mean_lost": 502.0
+        },
+        "evo64": {
+          "rescued_by_seed": [
+            774,
+            792,
+            696
+          ],
+          "lost_by_seed": [
+            781,
+            830,
+            886
+          ],
+          "mean_rescued": 754.0,
+          "mean_lost": 832.3333333333334
+        }
+      }
+    },
+    "piqa": {
+      "metric": "accuracy",
+      "contrast_unit": "percentage_points",
+      "methods": {
+        "dynamic": {
+          "value": 0.6474428726877042,
+          "ci95": [
+            0.6256755531374681,
+            0.6684802321363801
+          ]
+        },
+        "static256": {
+          "value": 0.6485310119695321,
+          "ci95": [
+            0.6267682263329706,
+            0.6702937976060935
+          ]
+        },
+        "static800": {
+          "value": 0.6447225244831338,
+          "ci95": [
+            0.6218715995647442,
+            0.6670293797606094
+          ]
+        },
+        "evo64": {
+          "value": 0.635836053681538,
+          "ci95": [
+            0.615524120420747,
+            0.6556039173014143
+          ]
+        }
+      },
+      "contrasts": {
+        "dynamic_vs_static256": {
+          "value": -0.10881392818279378,
+          "ci95": [
+            -0.6347479143997137,
+            0.4171200580341039
+          ]
+        },
+        "dynamic_vs_static800": {
+          "value": 0.2720348204570344,
+          "ci95": [
+            -1.088139281828071,
+            1.6322089227421182
+          ]
+        },
+        "dynamic_vs_evo64": {
+          "value": 1.1606819006166225,
+          "ci95": [
+            -0.29017047515415006,
+            2.593398621690202
+          ]
+        },
+        "static256_vs_static800": {
+          "value": 0.3808487486398282,
+          "ci95": [
+            -1.196953210010876,
+            1.90424374319913
+          ]
+        },
+        "static256_vs_evo64": {
+          "value": 1.2694958287994162,
+          "ci95": [
+            -0.29017047515413896,
+            2.8110264780558456
+          ]
+        },
+        "static800_vs_evo64": {
+          "value": 0.888647080159588,
+          "ci95": [
+            -0.5984766050054493,
+            2.303228146536152
+          ]
+        }
+      },
+      "records": 1838,
+      "clusters": 1838,
+      "vs_static256": {
+        "dynamic": {
+          "rescued_by_seed": [
+            47,
+            27,
+            2
+          ],
+          "lost_by_seed": [
+            49,
+            30,
+            3
+          ],
+          "mean_rescued": 25.333333333333332,
+          "mean_lost": 27.333333333333332
+        },
+        "static800": {
+          "rescued_by_seed": [
+            102
+          ],
+          "lost_by_seed": [
+            109
+          ],
+          "mean_rescued": 102.0,
+          "mean_lost": 109.0
+        },
+        "evo64": {
+          "rescued_by_seed": [
+            142,
+            140,
+            134
+          ],
+          "lost_by_seed": [
+            160,
+            155,
+            171
+          ],
+          "mean_rescued": 138.66666666666666,
+          "mean_lost": 162.0
+        }
+      }
+    },
+    "winogrande": {
+      "metric": "accuracy",
+      "contrast_unit": "percentage_points",
+      "methods": {
+        "dynamic": {
+          "value": 0.526440410418311,
+          "ci95": [
+            0.5024927650618255,
+            0.5503814785582741
+          ]
+        },
+        "static256": {
+          "value": 0.5430149960536701,
+          "ci95": [
+            0.516179952644041,
+            0.5698500394632992
+          ]
+        },
+        "static800": {
+          "value": 0.5359116022099447,
+          "ci95": [
+            0.5074980268350434,
+            0.5627466456195738
+          ]
+        },
+        "evo64": {
+          "value": 0.5135490660352533,
+          "ci95": [
+            0.4946066824519863,
+            0.5324914496185214
+          ]
+        }
+      },
+      "contrasts": {
+        "dynamic_vs_static256": {
+          "value": -1.6574585635359074,
+          "ci95": [
+            -4.025256511444331,
+            0.7109971060247356
+          ]
+        },
+        "dynamic_vs_static800": {
+          "value": -0.9471191791633693,
+          "ci95": [
+            -2.7098132070507597,
+            0.8418837148118754
+          ]
+        },
+        "dynamic_vs_evo64": {
+          "value": 1.2891344383057723,
+          "ci95": [
+            -1.1049723756905943,
+            3.7358589844777366
+          ]
+        },
+        "static256_vs_static800": {
+          "value": 0.7103393843725381,
+          "ci95": [
+            -1.9731649565903677,
+            3.4727703235990504
+          ]
+        },
+        "static256_vs_evo64": {
+          "value": 2.9465930018416797,
+          "ci95": [
+            0.13154433043933683,
+            5.761641673243889
+          ]
+        },
+        "static800_vs_evo64": {
+          "value": 2.2362536174691416,
+          "ci95": [
+            -0.4735595895816738,
+            4.867797947908523
+          ]
+        }
+      },
+      "records": 1267,
+      "clusters": 1267,
+      "vs_static256": {
+        "dynamic": {
+          "rescued_by_seed": [
+            169,
+            117,
+            126
+          ],
+          "lost_by_seed": [
+            196,
+            144,
+            135
+          ],
+          "mean_rescued": 137.33333333333334,
+          "mean_lost": 158.33333333333334
+        },
+        "static800": {
+          "rescued_by_seed": [
+            151
+          ],
+          "lost_by_seed": [
+            160
+          ],
+          "mean_rescued": 151.0,
+          "mean_lost": 160.0
+        },
+        "evo64": {
+          "rescued_by_seed": [
+            223,
+            215,
+            231
+          ],
+          "lost_by_seed": [
+            274,
+            244,
+            263
+          ],
+          "mean_rescued": 223.0,
+          "mean_lost": 260.3333333333333
+        }
+      }
+    },
+    "wikitext_conditional": {
+      "metric": "nll_per_token",
+      "contrast_unit": "nll_per_token",
+      "methods": {
+        "dynamic": {
+          "value": 3.949002249466458,
+          "ci95": [
+            3.882154076218618,
+            4.017281692193847
+          ],
+          "ppl": {
+            "value": 51.883574137254755,
+            "ci95": [
+              48.528636992926884,
+              55.54989868633623
+            ]
+          },
+          "stage29_mean_seed_ppl": 51.886149434979075
+        },
+        "static256": {
+          "value": 3.9741389243610907,
+          "ci95": [
+            3.905282844211506,
+            4.04421314408508
+          ],
+          "ppl": {
+            "value": 53.20428426281705,
+            "ci95": [
+              49.664125136092636,
+              57.0662654578912
+            ]
+          },
+          "stage29_mean_seed_ppl": 53.204284262817
+        },
+        "static800": {
+          "value": 3.9245180952826146,
+          "ci95": [
+            3.856155693659257,
+            3.9944860577835732
+          ],
+          "ppl": {
+            "value": 50.62867398226408,
+            "ci95": [
+              47.28323047155785,
+              54.29792748869071
+            ]
+          },
+          "stage29_mean_seed_ppl": 50.628673982264175
+        },
+        "evo64": {
+          "value": 3.9426746542653786,
+          "ci95": [
+            3.8687507312031193,
+            4.01948055607595
+          ],
+          "ppl": {
+            "value": 51.556312364461284,
+            "ci95": [
+              47.88253056027366,
+              55.67217973999254
+            ]
+          },
+          "stage29_mean_seed_ppl": 51.61684272701166
+        }
+      },
+      "contrasts": {
+        "dynamic_vs_static256": {
+          "value": 0.025136674894632893,
+          "ci95": [
+            0.018028992158613255,
+            0.031253089488958115
+          ]
+        },
+        "dynamic_vs_static800": {
+          "value": -0.0244841541838432,
+          "ci95": [
+            -0.030676503818076795,
+            -0.01828662062487695
+          ]
+        },
+        "dynamic_vs_evo64": {
+          "value": -0.0063275952010792835,
+          "ci95": [
+            -0.01991368136680688,
+            0.00705042291856405
+          ]
+        },
+        "static256_vs_static800": {
+          "value": -0.04962082907847609,
+          "ci95": [
+            -0.05945291947989223,
+            -0.038091296441100146
+          ]
+        },
+        "static256_vs_evo64": {
+          "value": -0.03146427009571218,
+          "ci95": [
+            -0.0466675906802206,
+            -0.016322344426183397
+          ]
+        },
+        "static800_vs_evo64": {
+          "value": 0.018156558982763915,
+          "ci95": [
+            0.0072532656118441735,
+            0.029351708273128004
+          ]
+        }
+      },
+      "records": 746,
+      "clusters": 61,
+      "scored_tokens": 276824
+    }
+  },
+  "macro_mc": {
+    "metric": "accuracy",
+    "contrast_unit": "percentage_points",
+    "methods": {
+      "dynamic": {
+        "value": 0.5345483169228333,
+        "ci95": [
+          0.5231757476676846,
+          0.5458343481232433
+        ]
+      },
+      "static256": {
+        "value": 0.5396171085630019,
+        "ci95": [
+          0.527279774127721,
+          0.5517591201360228
+        ]
+      },
+      "static800": {
+        "value": 0.5410252904551515,
+        "ci95": [
+          0.5285788633663444,
+          0.5530635486850005
+        ]
+      },
+      "evo64": {
+        "value": 0.52296328881573,
+        "ci95": [
+          0.5135487122051695,
+          0.532462109641288
+        ]
+      }
+    },
+    "contrasts": {
+      "dynamic_vs_static256": {
+        "value": -0.5068791640168602,
+        "ci95": [
+          -1.327686528625428,
+          0.30239764091373
+        ]
+      },
+      "dynamic_vs_static800": {
+        "value": -0.6476973532318131,
+        "ci95": [
+          -1.39055222100135,
+          0.09897701695049065
+        ]
+      },
+      "dynamic_vs_evo64": {
+        "value": 1.158502810710338,
+        "ci95": [
+          0.21543330518164847,
+          2.0843066062448354
+        ]
+      },
+      "static256_vs_static800": {
+        "value": -0.14081818921495293,
+        "ci95": [
+          -1.1912729531588189,
+          0.9215055250695559
+        ]
+      },
+      "static256_vs_evo64": {
+        "value": 1.665381974727198,
+        "ci95": [
+          0.5727512333281135,
+          2.7510722555444818
+        ]
+      },
+      "static800_vs_evo64": {
+        "value": 1.806200163942151,
+        "ci95": [
+          0.790280041126584,
+          2.831158859410167
+        ]
+      }
+    }
+  },
+  "seeds": [
+    579,
+    580,
+    581
+  ],
+  "cpu_ids": [
+    30,
+    31
+  ],
+  "bootstrap_draws": 5000,
+  "rng_seed": 470581,
+  "scope": "OPT-13B K20. Historical populations and frozen checkpoints. No fitting or timing. EvoPress is the Stage29 whole-layer 64-generation adaptation.",
+  "metrics": "Accuracy fractions (length-normalized except WinoGrande). Equal-weight MC task macro. Wiki PPL exponentiates mean seed token-weighted NLL. Original mean seed PPL also given.",
+  "paired": "Positive contrasts favor first method. Paired percentile intervals resample questions within task or whole Wiki articles, holding seeds fixed. Unadjusted for multiple tests. Rescues and losses compare to route 0 by seed, with a singleton for static800.",
+  "private_shard_sha256": {
+    "private_pilot_0.jsonl": "0028858ad164625e7daa52e6f910310b170532d530390b3b9dc1b13657bc98fd",
+    "private_pilot_1.jsonl": "0bf754c67b76240afb8a78b26839a56b36919e14248f84686314fc8ac1d57acf",
+    "private_pilot_2.jsonl": "b3e684504be17c4f5df47763a8b09bf8e4a42f8ef9fbb7348f0c04f402209e1a",
+    "private_fixed_0.jsonl": "702eed8c9628285da1e09c09639628f9cc38aed0919f6a5a2d583ae08c1b331a",
+    "private_fixed_1.jsonl": "eb6bf511cb95666ee7802c957dec9ddd4be056fe3d6c16de532b6836f348490d",
+    "private_fixed_2.jsonl": "7b68335257978cd9736dc3f5fc5b8e9ababe3b9231665dd2ef46b5d4b15eb136"
+  },
+  "sha256": {
+    "tools/stage47_complete_bank_v1.py": "54f33a0207c9200416cf9ece3c98ee01fb7557b43a61714917d96ef4fdeb6e63",
+    "tools/stage47_bank_report_v1.py": "f8c06bc223f536fcb13666537bfb0e7cb7e80f50477fc5841c7208d7559ee2aa",
+    "tools/stage47_paired_fixed_v1.py": "7d250da6bf9a640ffaca679e7a285577ac3ae2f889ec1844e369a897f88e4684",
+    "runs/stage29_literature_20261113_01_main/private_quality_002.jsonl": "512e374e9c287c9869b72ecdff7cd854ef5ada9acee56c4ceab61eda7871a5a8",
+    "runs/stage29_literature_20261113_01_main/policies_002.json": "ac947261cc48436e295ca44cbc96dd9174e18678084fa15f170a59a0c07c3dc7",
+    "runs/stage29_literature_20261113_01_main/summary.json": "333b42915fc29baa07656aef1a6be38a8a521443b7605b2d21f40faf4f48fe7f",
+    "runs/stage29_literature_20261113_01_main/protocol.json": "b4a6dd3e876aa58e344233e9e929b6031cd67b96a97cc127b105cabde40dae7c",
+    "runs/stage47_bank_20261217_02_main/protocol.json": "0762560f9ae9dadcf73280cb905efd1ea1569cd0136ca45f1fb5378f7e596811",
+    "runs/stage47_bank_20261217_02_main/fixed_summary.json": "0df9ac8da0106ba51fcfc42dde8f7eb331d3f73595c503ef4c17b1234be4f308"
+  }
+}
