@@ -1,0 +1,95 @@
+{
+  "model": {
+    "repository": "NousResearch/Llama-2-13b-hf",
+    "files": {
+      "LICENSE.txt": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "8c17c2ebb0ea011be9981cc3922db8ca8fa61e828c5d3f44cb6ae342bf80460b",
+        "Size": 7020
+      },
+      "README.md": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "ec0ad2282d9697a33f6d4dcca115e637c9f4ee353f93db666ce4d5423263fccd",
+        "Size": 10111
+      },
+      "Responsible-Use-Guide.pdf": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "525dc349d71fe257fce4098c146446df6fef4247174f351381e4c3214af126f0",
+        "Size": 1253223
+      },
+      "USE_POLICY.md": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "7c23fb36d80141c4ab8cdbb61ee4790102ebd2bf7aeff414453177d4f2110e5d",
+        "Size": 4766
+      },
+      "config.json": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "1097c7b0a34a15216bd5e5fba39d439875e8a3b37dc6f36af02ab64223cbaac4",
+        "Size": 631
+      },
+      "configuration.json": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+        "Size": 73
+      },
+      "generation_config.json": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "c14b644023fb0b0739d8aab082c276ad8bc81f425b0e4a81ef1604d0e77efc38",
+        "Size": 196
+      },
+      "model-00001-of-00003.safetensors": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "8c032219be6d961f65c163ff9eff9b8b928457a92da1f1a304ffd4ea86f76691",
+        "Size": 9948693272
+      },
+      "model-00002-of-00003.safetensors": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "ec651f5d05472a91b9f6a48872270b63446b09cedfb4ccc901912557fac7a896",
+        "Size": 9904129368
+      },
+      "model-00003-of-00003.safetensors": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "6f6c3a24a8013f9ac268e88c526f4d8ed8e6507e1f957167fd5d09f85341eda5",
+        "Size": 6178962272
+      },
+      "model.safetensors.index.json": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "0f225abcdf561918e05c9509b5e20cc1e5daf4d007e14aceae233481813d1929",
+        "Size": 33444
+      },
+      "special_tokens_map.json": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "2ea88203b955648951a454e73a73967ff77ba4e79ae8ceb4400d4ab2cb040777",
+        "Size": 435
+      },
+      "tokenizer.model": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+        "Size": 499723
+      },
+      "tokenizer_config.json": {
+        "Revision": "7f17926d26c9a0693c1bfc556cddb750fa8eebef",
+        "Sha256": "37951d5a1e0c6a77f88c61f79972f17e889b62258aadff4c61eacd3fb567fe72",
+        "Size": 746
+      }
+    }
+  },
+  "programs": {
+    "stage54_llama_fit_v1.py": "b974fa2d11266972694d37232d018b31fd29c8ce8a7b06a66dbc78c1c600fe92",
+    "stage54_llama_core_v1.py": "a089d0fa4063e09cb3fd9daefac147bff4a93695a6013f2a6a0e1e80e424a199",
+    "stage54_llama_smoke_v1.py": "ecbd2c587685b44387f09d556e77acf6eac3934e5613e3228bb88c6a5aa4113d",
+    "stage54_llama_eval_v1.py": "3c35c4cc81aa4995fc09b6e15a491e2513a2c101f581435988cd88fbf85f8fac",
+    "stage54_llama_mc_v1.py": "69a83de3231cd632c7e8ffca82824690ade13f5e23075b2b57d5d4a45dc5a8cf",
+    "stage54_llama_runtime_v1.py": "1d93b093bea4379b9d26100bda47c94e41e57e7bb7870d877630c64ac4074211",
+    "stage54_llama_download_v1.py": "a9e18f497c44be77cbb5b4bc71e1df938224224ceabe48e87fcf06e384cc0bfb",
+    "stage54_llama_data_v1.py": "7f0f78752aa45b71a2be88fda318b1f912a004695f220a58f260b67a2a82d00c",
+    "stage54_llama_smoke_v2.py": "a5746da94e6bc75dcb5015bbf0596af682de1347109f10604f280626318d9ce4",
+    "stage54_llama_search_v1.py": "225539f7b70c835f328175005d492f86efbae2ac6a66b2f4206a084da18050ae",
+    "stage54_llama_stats_v1.py": "c16946f4b3ffa1812770c618f69dd24d8383ac880ca76cfa8e145a54434c064c",
+    "adaptive_choice_core_v3.py": "d53b4560932d7ec1aa6180062e40c0edf7a1c806102738f408ffb192b8bba074",
+    "deep_swap_core_v1.py": "ddc9713b659c02f747e291c6044a7f86f5fb055cbc13f04688ddff1d220840fe",
+    "stage50_fit_v1.py": "afb790f9df7df4016c8262d9bd54cd1d3521ef7950bb4463bb570981db935756"
+  },
+  "data": "470f843d0f3f69467ecf40f3adfbaa07d9f0f4ec7e9e85dac494057dc7696432",
+  "protocol": "9b18d0c9b432f51a009429d4142b3f9dc064307b0525e5118ef5525b334804aa"
+}

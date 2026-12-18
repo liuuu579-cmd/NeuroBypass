@@ -1,0 +1,394 @@
+{
+  "program": "stage54_llama_mc_v1.py",
+  "program_sha256": "69a83de3231cd632c7e8ffca82824690ade13f5e23075b2b57d5d4a45dc5a8cf",
+  "checkpoint": "Llama-2-13b-hf",
+  "depth": 40,
+  "masks": [
+    [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      19,
+      22,
+      24,
+      25,
+      26,
+      27,
+      29,
+      31,
+      32,
+      33,
+      34,
+      35,
+      38,
+      39
+    ],
+    [
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      19,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      38
+    ],
+    [
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      38,
+      39
+    ],
+    [
+      2,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      38
+    ],
+    [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      38
+    ],
+    [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      19,
+      22,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      38,
+      39
+    ],
+    [
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      38
+    ],
+    [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      16,
+      17,
+      18,
+      19,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      38
+    ]
+  ],
+  "full_route_id": -1,
+  "seed": 540579,
+  "per_task": 128,
+  "sample_order": [
+    "piqa",
+    "hellaswag",
+    "winogrande",
+    "wikitext_conditional"
+  ],
+  "stage29_manifest_sha256": "1b911472f57e09487e4719825da501c9309c1d5d64f4d971aef91314614bd0af",
+  "private_scores_sha256": "a65fb34ee7d34bf2d4ccad1b5c1665b43ea4f371dd596fc2c3cb4a85f4ab5492",
+  "protocol": "Previously reviewed benchmarks. One full prompt route per question. WinoGrande uses preblank only. PIQA and HellaSwag normalize by option characters. WikiText test uses the same document and numerical token offset as Stage 29 but Llama tokenization changes boundaries. 128-token prefix including BOS and up to 384 future targets. Conditional PPL only.",
+  "methods": {
+    "full": {
+      "piqa": {
+        "count": 128,
+        "route_counts": {
+          "-1": 128
+        },
+        "metric": "acc_norm",
+        "correct": 103,
+        "accuracy": 0.8046875
+      },
+      "hellaswag": {
+        "count": 128,
+        "route_counts": {
+          "-1": 128
+        },
+        "metric": "acc_norm",
+        "correct": 109,
+        "accuracy": 0.8515625
+      },
+      "winogrande": {
+        "count": 128,
+        "route_counts": {
+          "-1": 128
+        },
+        "metric": "acc",
+        "correct": 88,
+        "accuracy": 0.6875
+      },
+      "wikitext_conditional": {
+        "count": 128,
+        "route_counts": {
+          "-1": 128
+        },
+        "scored_tokens": 48977,
+        "nll_per_token": 1.7190327842293105,
+        "conditional_ppl": 5.579129631612476
+      },
+      "mc_macro_accuracy": 0.78125
+    },
+    "static": {
+      "piqa": {
+        "count": 128,
+        "route_counts": {
+          "1": 128
+        },
+        "metric": "acc_norm",
+        "correct": 64,
+        "accuracy": 0.5
+      },
+      "hellaswag": {
+        "count": 128,
+        "route_counts": {
+          "1": 128
+        },
+        "metric": "acc_norm",
+        "correct": 38,
+        "accuracy": 0.296875
+      },
+      "winogrande": {
+        "count": 128,
+        "route_counts": {
+          "1": 128
+        },
+        "metric": "acc",
+        "correct": 62,
+        "accuracy": 0.484375
+      },
+      "wikitext_conditional": {
+        "count": 128,
+        "route_counts": {
+          "1": 128
+        },
+        "scored_tokens": 48977,
+        "nll_per_token": 4.934556795160628,
+        "conditional_ppl": 139.01151829936936
+      },
+      "mc_macro_accuracy": 0.4270833333333333
+    },
+    "teacher": {
+      "piqa": {
+        "count": 128,
+        "route_counts": {
+          "0": 34,
+          "1": 94
+        },
+        "metric": "acc_norm",
+        "correct": 63,
+        "accuracy": 0.4921875
+      },
+      "hellaswag": {
+        "count": 128,
+        "route_counts": {
+          "0": 36,
+          "1": 92
+        },
+        "metric": "acc_norm",
+        "correct": 36,
+        "accuracy": 0.28125
+      },
+      "winogrande": {
+        "count": 128,
+        "route_counts": {
+          "0": 34,
+          "1": 94
+        },
+        "metric": "acc",
+        "correct": 62,
+        "accuracy": 0.484375
+      },
+      "wikitext_conditional": {
+        "count": 128,
+        "route_counts": {
+          "0": 8,
+          "1": 120
+        },
+        "scored_tokens": 48977,
+        "nll_per_token": 4.928860783902008,
+        "conditional_ppl": 138.22195793316868
+      },
+      "mc_macro_accuracy": 0.4192708333333333
+    },
+    "trio": {
+      "piqa": {
+        "count": 128,
+        "route_counts": {
+          "0": 68,
+          "1": 60
+        },
+        "metric": "acc_norm",
+        "correct": 64,
+        "accuracy": 0.5
+      },
+      "hellaswag": {
+        "count": 128,
+        "route_counts": {
+          "0": 39,
+          "1": 89
+        },
+        "metric": "acc_norm",
+        "correct": 38,
+        "accuracy": 0.296875
+      },
+      "winogrande": {
+        "count": 128,
+        "route_counts": {
+          "0": 31,
+          "1": 97
+        },
+        "metric": "acc",
+        "correct": 61,
+        "accuracy": 0.4765625
+      },
+      "wikitext_conditional": {
+        "count": 128,
+        "route_counts": {
+          "0": 14,
+          "1": 114
+        },
+        "scored_tokens": 48977,
+        "nll_per_token": 4.9175348397344365,
+        "conditional_ppl": 136.66529572978249
+      },
+      "mc_macro_accuracy": 0.4244791666666667
+    }
+  }
+}

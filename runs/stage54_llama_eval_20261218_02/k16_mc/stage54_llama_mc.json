@@ -1,0 +1,322 @@
+{
+  "program": "stage54_llama_mc_v1.py",
+  "program_sha256": "69a83de3231cd632c7e8ffca82824690ade13f5e23075b2b57d5d4a45dc5a8cf",
+  "checkpoint": "Llama-2-13b-hf",
+  "depth": 40,
+  "masks": [
+    [
+      9,
+      10,
+      11,
+      12,
+      13,
+      18,
+      19,
+      24,
+      25,
+      26,
+      27,
+      29,
+      31,
+      33,
+      34,
+      35
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      13,
+      19,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      19,
+      24,
+      25,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      17,
+      18,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      33,
+      35
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      13,
+      17,
+      18,
+      24,
+      26,
+      27,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      18,
+      19,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      18,
+      19,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      35
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      19,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      33,
+      35
+    ]
+  ],
+  "full_route_id": -1,
+  "seed": 540579,
+  "per_task": 128,
+  "sample_order": [
+    "piqa",
+    "hellaswag",
+    "winogrande",
+    "wikitext_conditional"
+  ],
+  "stage29_manifest_sha256": "1b911472f57e09487e4719825da501c9309c1d5d64f4d971aef91314614bd0af",
+  "private_scores_sha256": "ada8752666c70662ca996d4d69940b4a6609142ffb779fd86ed7134d0baee3c1",
+  "protocol": "Previously reviewed benchmarks. One full prompt route per question. WinoGrande uses preblank only. PIQA and HellaSwag normalize by option characters. WikiText test uses the same document and numerical token offset as Stage 29 but Llama tokenization changes boundaries. 128-token prefix including BOS and up to 384 future targets. Conditional PPL only.",
+  "methods": {
+    "full": {
+      "piqa": {
+        "count": 128,
+        "route_counts": {
+          "-1": 128
+        },
+        "metric": "acc_norm",
+        "correct": 103,
+        "accuracy": 0.8046875
+      },
+      "hellaswag": {
+        "count": 128,
+        "route_counts": {
+          "-1": 128
+        },
+        "metric": "acc_norm",
+        "correct": 109,
+        "accuracy": 0.8515625
+      },
+      "winogrande": {
+        "count": 128,
+        "route_counts": {
+          "-1": 128
+        },
+        "metric": "acc",
+        "correct": 88,
+        "accuracy": 0.6875
+      },
+      "wikitext_conditional": {
+        "count": 128,
+        "route_counts": {
+          "-1": 128
+        },
+        "scored_tokens": 48977,
+        "nll_per_token": 1.7190327842293105,
+        "conditional_ppl": 5.579129631612476
+      },
+      "mc_macro_accuracy": 0.78125
+    },
+    "static": {
+      "piqa": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "metric": "acc_norm",
+        "correct": 89,
+        "accuracy": 0.6953125
+      },
+      "hellaswag": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "metric": "acc_norm",
+        "correct": 70,
+        "accuracy": 0.546875
+      },
+      "winogrande": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "metric": "acc",
+        "correct": 78,
+        "accuracy": 0.609375
+      },
+      "wikitext_conditional": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "scored_tokens": 48977,
+        "nll_per_token": 2.7338936605844997,
+        "conditional_ppl": 15.392704456568595
+      },
+      "mc_macro_accuracy": 0.6171875
+    },
+    "teacher": {
+      "piqa": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "metric": "acc_norm",
+        "correct": 89,
+        "accuracy": 0.6953125
+      },
+      "hellaswag": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "metric": "acc_norm",
+        "correct": 70,
+        "accuracy": 0.546875
+      },
+      "winogrande": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "metric": "acc",
+        "correct": 78,
+        "accuracy": 0.609375
+      },
+      "wikitext_conditional": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "scored_tokens": 48977,
+        "nll_per_token": 2.7338936605844997,
+        "conditional_ppl": 15.392704456568595
+      },
+      "mc_macro_accuracy": 0.6171875
+    },
+    "trio": {
+      "piqa": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "metric": "acc_norm",
+        "correct": 89,
+        "accuracy": 0.6953125
+      },
+      "hellaswag": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "metric": "acc_norm",
+        "correct": 70,
+        "accuracy": 0.546875
+      },
+      "winogrande": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "metric": "acc",
+        "correct": 78,
+        "accuracy": 0.609375
+      },
+      "wikitext_conditional": {
+        "count": 128,
+        "route_counts": {
+          "0": 128
+        },
+        "scored_tokens": 48977,
+        "nll_per_token": 2.7338936605844997,
+        "conditional_ppl": 15.392704456568595
+      },
+      "mc_macro_accuracy": 0.6171875
+    }
+  }
+}

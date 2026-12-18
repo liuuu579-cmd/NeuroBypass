@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "script": "1ba3b337f5bf636f41b756a9380fdafeb2d174af20a170c992ec695673af41c9",
+  "c4": {
+    "20": {
+      "default": 3,
+      "bank": "a2f747b4cbf7e17de64a649db6c9de28c78708a640e6c9b76001babd68eb07c0",
+      "selection": "5373160c2ee604e348179c175282dfdaad126dcd119ace2b5254bcd00b613f63",
+      "kl": 1.4255529249607997,
+      "static": 1.4234837781042309
+    },
+    "16": {
+      "default": 0,
+      "bank": "97099584d4a20114534365edfe1fe562d3f49a8f55f34728245cc7fb1b28e7db",
+      "selection": "3e421a65cb1f717819639f6e756c8fe667ea9a232fe317f466ea04d49c0ae784",
+      "kl": 0.8592013082067391,
+      "static": 0.8592013082067391
+    },
+    "24": {
+      "default": 1,
+      "bank": "87c3fe496f4dcadc5385846a523334277ddc7618439c62b126c88f1c639601ec",
+      "selection": "591df3a0ef078984e9901aadf731dc9dae4f4161cd77d16dc10ac0b9e91c85bd",
+      "kl": 2.7154186457465146,
+      "static": 2.7489056926549287
+    }
+  },
+  "timing": "02bbca5cc5b3af9a68f7cc05862874b416f8d20af7ab7b46b76b136a9abd3905",
+  "verified_timing_rows": 192,
+  "static_dynamic_same_path_pairs": 46,
+  "correct_route_and_kv": true
+}

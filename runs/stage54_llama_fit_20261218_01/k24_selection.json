@@ -1,0 +1,240 @@
+{
+  "k": 24,
+  "bank": "87c3fe496f4dcadc5385846a523334277ddc7618439c62b126c88f1c639601ec",
+  "teachers": [
+    {
+      "seed": 579,
+      "filename": "private_k24_prompt_s579_e020.pth",
+      "epoch": 20,
+      "sha256": "f8a021540a3ac60c4f5095482e8ffd6119397402a3b68107af286783faa55208"
+    },
+    {
+      "seed": 580,
+      "filename": "private_k24_prompt_s580_e000.pth",
+      "epoch": 0,
+      "sha256": "55cedc93e388c87d733d65b78e8e6d7b2156ca56fc789068c05b97e0d7871087"
+    },
+    {
+      "seed": 581,
+      "filename": "private_k24_prompt_s581_e000.pth",
+      "epoch": 0,
+      "sha256": "8ff07f7b9f97c5108ea28a90d9eebd82b49848f0eb34886ab63fd4158eda118f"
+    }
+  ],
+  "compact": {
+    "checkpoint": "c2c6748fabf13952b2ec7d348f96f501652aa867f4bd3bf109816a52828e8093",
+    "history": [
+      {
+        "epoch": 1,
+        "agreement": 0.740234375,
+        "switches": 819,
+        "teacher_switches": 461,
+        "switch_f1": 0.584375,
+        "loss": 1.6816915273666382,
+        "selection": 0.6623046875
+      },
+      {
+        "epoch": 2,
+        "agreement": 0.83203125,
+        "switches": 547,
+        "teacher_switches": 461,
+        "switch_f1": 0.6587301587301587,
+        "loss": 1.2214564085006714,
+        "selection": 0.7453807043650793
+      },
+      {
+        "epoch": 3,
+        "agreement": 0.87646484375,
+        "switches": 408,
+        "teacher_switches": 461,
+        "switch_f1": 0.7088607594936709,
+        "loss": 1.0510019063949585,
+        "selection": 0.7926628016218354
+      },
+      {
+        "epoch": 4,
+        "agreement": 0.88818359375,
+        "switches": 386,
+        "teacher_switches": 461,
+        "switch_f1": 0.7296340023612751,
+        "loss": 0.9612582921981812,
+        "selection": 0.8089087980556375
+      },
+      {
+        "epoch": 5,
+        "agreement": 0.8837890625,
+        "switches": 567,
+        "teacher_switches": 461,
+        "switch_f1": 0.7684824902723736,
+        "loss": 0.9144929051399231,
+        "selection": 0.8261357763861867
+      },
+      {
+        "epoch": 6,
+        "agreement": 0.90478515625,
+        "switches": 428,
+        "teacher_switches": 461,
+        "switch_f1": 0.7806524184476941,
+        "loss": 0.8897003531455994,
+        "selection": 0.8427187873488471
+      },
+      {
+        "epoch": 7,
+        "agreement": 0.91064453125,
+        "switches": 400,
+        "teacher_switches": 461,
+        "switch_f1": 0.7874564459930313,
+        "loss": 0.8724978566169739,
+        "selection": 0.8490504886215157
+      },
+      {
+        "epoch": 8,
+        "agreement": 0.91064453125,
+        "switches": 478,
+        "teacher_switches": 461,
+        "switch_f1": 0.805111821086262,
+        "loss": 0.8576304316520691,
+        "selection": 0.857878176168131
+      },
+      {
+        "epoch": 9,
+        "agreement": 0.91748046875,
+        "switches": 402,
+        "teacher_switches": 461,
+        "switch_f1": 0.8041714947856315,
+        "loss": 0.848579466342926,
+        "selection": 0.8608259817678158
+      },
+      {
+        "epoch": 10,
+        "agreement": 0.91015625,
+        "switches": 471,
+        "teacher_switches": 461,
+        "switch_f1": 0.8025751072961373,
+        "loss": 0.8363773822784424,
+        "selection": 0.8563656786480687
+      },
+      {
+        "epoch": 11,
+        "agreement": 0.9111328125,
+        "switches": 417,
+        "teacher_switches": 461,
+        "switch_f1": 0.7927107061503417,
+        "loss": 0.827548623085022,
+        "selection": 0.8519217593251709
+      },
+      {
+        "epoch": 12,
+        "agreement": 0.91455078125,
+        "switches": 402,
+        "teacher_switches": 461,
+        "switch_f1": 0.7972190034762456,
+        "loss": 0.8181314468383789,
+        "selection": 0.8558848923631228
+      },
+      {
+        "epoch": 13,
+        "agreement": 0.9111328125,
+        "switches": 419,
+        "teacher_switches": 461,
+        "switch_f1": 0.7931818181818182,
+        "loss": 0.8105145692825317,
+        "selection": 0.8521573153409091
+      },
+      {
+        "epoch": 14,
+        "agreement": 0.9130859375,
+        "switches": 517,
+        "teacher_switches": 461,
+        "switch_f1": 0.8179959100204499,
+        "loss": 0.8053339123725891,
+        "selection": 0.865540923760225
+      },
+      {
+        "epoch": 15,
+        "agreement": 0.9169921875,
+        "switches": 463,
+        "teacher_switches": 461,
+        "switch_f1": 0.816017316017316,
+        "loss": 0.7976779937744141,
+        "selection": 0.8665047517586579
+      },
+      {
+        "epoch": 16,
+        "agreement": 0.9150390625,
+        "switches": 451,
+        "teacher_switches": 461,
+        "switch_f1": 0.8092105263157895,
+        "loss": 0.7925038933753967,
+        "selection": 0.8621247944078947
+      },
+      {
+        "epoch": 17,
+        "agreement": 0.916015625,
+        "switches": 505,
+        "teacher_switches": 461,
+        "switch_f1": 0.8219461697722568,
+        "loss": 0.786963939666748,
+        "selection": 0.8689808973861284
+      },
+      {
+        "epoch": 18,
+        "agreement": 0.9130859375,
+        "switches": 451,
+        "teacher_switches": 461,
+        "switch_f1": 0.8048245614035088,
+        "loss": 0.7830995321273804,
+        "selection": 0.8589552494517544
+      },
+      {
+        "epoch": 19,
+        "agreement": 0.9150390625,
+        "switches": 471,
+        "teacher_switches": 461,
+        "switch_f1": 0.8133047210300429,
+        "loss": 0.7798427939414978,
+        "selection": 0.8641718917650214
+      },
+      {
+        "epoch": 20,
+        "agreement": 0.912109375,
+        "switches": 471,
+        "teacher_switches": 461,
+        "switch_f1": 0.8068669527896996,
+        "loss": 0.7775135040283203,
+        "selection": 0.8594881638948497
+      },
+      {
+        "epoch": 21,
+        "agreement": 0.91357421875,
+        "switches": 480,
+        "teacher_switches": 461,
+        "switch_f1": 0.8119022316684378,
+        "loss": 0.7759351134300232,
+        "selection": 0.8627382252092188
+      },
+      {
+        "epoch": 22,
+        "agreement": 0.9140625,
+        "switches": 479,
+        "teacher_switches": 461,
+        "switch_f1": 0.8127659574468085,
+        "loss": 0.7751467823982239,
+        "selection": 0.8634142287234042
+      }
+    ],
+    "best": {
+      "epoch": 17,
+      "agreement": 0.916015625,
+      "switches": 505,
+      "teacher_switches": 461,
+      "switch_f1": 0.8219461697722568,
+      "loss": 0.786963939666748,
+      "selection": 0.8689808973861284
+    },
+    "seed": 500579,
+    "parameters": 249870,
+    "empty_switch_f1": 1.0
+  },
+  "fallback": 1
+}

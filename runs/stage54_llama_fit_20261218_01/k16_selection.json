@@ -1,0 +1,240 @@
+{
+  "k": 16,
+  "bank": "97099584d4a20114534365edfe1fe562d3f49a8f55f34728245cc7fb1b28e7db",
+  "teachers": [
+    {
+      "seed": 579,
+      "filename": "private_k16_prompt_s579_e000.pth",
+      "epoch": 0,
+      "sha256": "6026fe062cabf7497294195ec325558d6fe64ec0e5cbc00414591281e19f6855"
+    },
+    {
+      "seed": 580,
+      "filename": "private_k16_prompt_s580_e008.pth",
+      "epoch": 8,
+      "sha256": "6326c3ea68abad69cfb11fe0629da6bb60c4e7d6d9dd2ccb25a6138296fbc317"
+    },
+    {
+      "seed": 581,
+      "filename": "private_k16_prompt_s581_e008.pth",
+      "epoch": 8,
+      "sha256": "7739d3cf8e73e87ce94c88b66ae883f826770b5e011107425fc53eef0e120375"
+    }
+  ],
+  "compact": {
+    "checkpoint": "96b6804aa801d1a8f73c16de58be6b73bc9b3723ba67a4931884e5d687febf42",
+    "history": [
+      {
+        "epoch": 1,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 1.0768426656723022,
+        "selection": 1.0
+      },
+      {
+        "epoch": 2,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.8200551271438599,
+        "selection": 1.0
+      },
+      {
+        "epoch": 3,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.7215070724487305,
+        "selection": 1.0
+      },
+      {
+        "epoch": 4,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6863540410995483,
+        "selection": 1.0
+      },
+      {
+        "epoch": 5,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6700593829154968,
+        "selection": 1.0
+      },
+      {
+        "epoch": 6,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.664445161819458,
+        "selection": 1.0
+      },
+      {
+        "epoch": 7,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6567334532737732,
+        "selection": 1.0
+      },
+      {
+        "epoch": 8,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6545515060424805,
+        "selection": 1.0
+      },
+      {
+        "epoch": 9,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6531752347946167,
+        "selection": 1.0
+      },
+      {
+        "epoch": 10,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6477246284484863,
+        "selection": 1.0
+      },
+      {
+        "epoch": 11,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6431873440742493,
+        "selection": 1.0
+      },
+      {
+        "epoch": 12,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6392498016357422,
+        "selection": 1.0
+      },
+      {
+        "epoch": 13,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6364223957061768,
+        "selection": 1.0
+      },
+      {
+        "epoch": 14,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6349225640296936,
+        "selection": 1.0
+      },
+      {
+        "epoch": 15,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.632258951663971,
+        "selection": 1.0
+      },
+      {
+        "epoch": 16,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6306339502334595,
+        "selection": 1.0
+      },
+      {
+        "epoch": 17,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6288206577301025,
+        "selection": 1.0
+      },
+      {
+        "epoch": 18,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6275194883346558,
+        "selection": 1.0
+      },
+      {
+        "epoch": 19,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6263644099235535,
+        "selection": 1.0
+      },
+      {
+        "epoch": 20,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.625498354434967,
+        "selection": 1.0
+      },
+      {
+        "epoch": 21,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6249037384986877,
+        "selection": 1.0
+      },
+      {
+        "epoch": 22,
+        "agreement": 1.0,
+        "switches": 0,
+        "teacher_switches": 0,
+        "switch_f1": 1.0,
+        "loss": 0.6245787739753723,
+        "selection": 1.0
+      }
+    ],
+    "best": {
+      "epoch": 1,
+      "agreement": 1.0,
+      "switches": 0,
+      "teacher_switches": 0,
+      "switch_f1": 1.0,
+      "loss": 1.0768426656723022,
+      "selection": 1.0
+    },
+    "seed": 500579,
+    "parameters": 249870,
+    "empty_switch_f1": 1.0
+  },
+  "fallback": 0
+}
