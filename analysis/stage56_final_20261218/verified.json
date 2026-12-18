@@ -1,0 +1,15 @@
+{
+  "program": "84f7619ec80814b53c29d975584080df6196a650ae1b5bdfd822fa824ae0df55",
+  "sources": {
+    "stage56_decisions_20261218_01": "6d2ca2d98c4684eecd0a8503bff2753de5c29b1c94d72e1caad6c22d61376b41",
+    "stage56_opt_greedy_20261218_01": "cbd98ed3981bff99d52f47982c0ee660682e31fa22654fec64b3fd0d84339237",
+    "stage56_llama_matrix_20261218_01": "8ae3693387c8e735fa04beb0011aa93042071dff55adbdd53c9b9c71ae61e35c"
+  },
+  "files": {
+    "llama_tasks.json": "b1a508567ef40bd7017addb145bd63f0cfe976a4a32fd618adfb8860247ef1cb",
+    "opt_c4.json": "241790318226bc53c1c12fbc21e3713d729e08b4f2a65125e499687db2b2700a",
+    "opt_tasks.json": "fd97168d9dd1f7650daa65fd8a7e3f89ea5513e8eff45bb6baec2398b04ff62a",
+    "llama_c4.json": "84d6475f7ee46136092a3c38abb4ab4e814506e8df6d259d2c59b594d65e28c8"
+  },
+  "llama_greedy": "60d7d3f3b3698b172955669a32803ebeb04d226c13ccb2aca442f19bd1516cb7"
+}
