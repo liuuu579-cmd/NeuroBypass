@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "OPT-13B": {
+      "seed": 580,
+      "timing_rows": 384,
+      "matched_prompts": 32,
+      "sha256": "938df773eb1a175286029998dddd722d1a1ea377916dac2a57fe82f074824d75",
+      "identical_masks": true,
+      "tasks": 13147,
+      "c4": 4096
+    },
+    "Llama-2-13B": {
+      "seed": 579,
+      "timing_rows": 384,
+      "matched_prompts": 32,
+      "sha256": "bec6ca299e66a8e8fec33f00ee1cf22f346ed5d2898017457f84dc31a7df8b56",
+      "identical_masks": true,
+      "tasks": 13147,
+      "c4": 1024
+    }
+  },
+  "passed": true,
+  "report": "cc2870ec968d6833e3262b88c9be70fe34d50044f2658472b429002d47638ff9",
+  "replayed_search_seeds": [
+    579,
+    580,
+    581
+  ],
+  "program": "4b4a0759d6607b48b18c59215d21d35af1e3598c1f5b01a1828058ce891604ad"
+}

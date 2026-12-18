@@ -1,0 +1,30 @@
+{
+  "model": "Llama 2 13B Base",
+  "k": 20,
+  "seed": 581,
+  "config": {
+    "initially_generated": 64,
+    "initial_tokens": 2048,
+    "offspring": 32,
+    "stage_tokens": [
+      2048,
+      32768
+    ],
+    "generations": 266,
+    "calibration_tokens": 131072,
+    "calibration_seed": 510579
+  },
+  "train_sha256": "dedf8de10e106b59b9cbcc3deb6c8550b06f9ba98a32db31c79eed35214c758b",
+  "official": {
+    "paper": "https://arxiv.org/abs/2410.14649",
+    "repository": "https://github.com/IST-DASLab/EvoPress",
+    "revision": "a66a6974e91d27ede9043f07f885709732a9a9b1",
+    "algorithm_source": "evo_drop_search.py",
+    "fitness_source": "src/metrics.py"
+  },
+  "programs": {
+    "stage55_evo_v2.py": "c27240890b8da127c9335f956c061bbe7703162e8c36dd4bfc5dcf197bda1a46",
+    "literature_evolution_core_v1.py": "19c1373cdf2ad38edad04dc8a9dea5c1632ec263926d95b9ff2e88cd18f8ed49",
+    "stage51_evo_v1.py": "65f092b9b008c24ddce2edf3becc5ea44a7de8bebd678e4359d4b5688121d7cf"
+  }
+}
