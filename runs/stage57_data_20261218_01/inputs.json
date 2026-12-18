@@ -1,0 +1,51 @@
+{
+  "tasks": {
+    "arc_challenge": {
+      "n": 1172,
+      "max_route": 170,
+      "metric": "acc_norm"
+    },
+    "arc_easy": {
+      "n": 2376,
+      "max_route": 157,
+      "metric": "acc"
+    },
+    "boolq": {
+      "n": 3270,
+      "max_route": 1059,
+      "metric": "acc"
+    },
+    "hellaswag": {
+      "n": 10042,
+      "max_route": 106,
+      "metric": "acc_norm"
+    },
+    "piqa": {
+      "n": 1838,
+      "max_route": 33,
+      "metric": "acc"
+    },
+    "winogrande": {
+      "n": 1267,
+      "max_route": 34,
+      "metric": "acc"
+    }
+  },
+  "sha256": "dd7b72c0a6be553659b64e9daca0ecd169b71233c31d2601c7132ec3dce52276",
+  "program": "dfc2ea3ba5fde1097c13325af4941ff961351ec874220077e3d02104474bc78b",
+  "sources": {
+    "ARC-V1-Feb2018.zip": "6d2d5ab50b2ceec6ba5f79c921be77cf2de712ea25a2b3f4fff3acc101cecfa0",
+    "super_glue-validation.arrow": "d543a1bc090123e041c89af6f75c6d33fa67c826bc1fdb9a08cd50c6f3b618a2",
+    "piqa-validation.arrow": "6e14731c78016adc6a5738d661111f5cb4c6bce461c454561eb66be4abc39222",
+    "winogrande-validation.arrow": "992af8404b202ada4356228ed2ebb27f10495126efdf78678ced33e94e82b830",
+    "hellaswag-validation.arrow": "fdd100245fae28e387869527dd0b8af1a0a931f7cf364abaf6f3138de7f0d27b"
+  },
+  "model": {
+    "config.json": "05bcf525449fe484fd741ec49620e96e74992c13e46d83327165645a38666ce6",
+    "vocab.json": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab",
+    "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "pytorch_model-00001-of-00002.bin": "9fe9acfd39b64d2f51371afac60af02289eea8451c5e28ede2f67fec5505f50c",
+    "pytorch_model-00002-of-00002.bin": "3081528684cb8aa0f3d5b7d2fac2c93c9742a1daa7ec8b8fbcd44459370b2690"
+  },
+  "format": "No special token in scored pairs. BOS + prompt to router. WinoGrande common prefix only."
+}

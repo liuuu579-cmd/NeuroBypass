@@ -1,0 +1,9 @@
+{
+  "questions": 19965,
+  "pairs": 67106,
+  "delimiter": "space",
+  "zip_sha256": "c4d1d06bd776c9eef387b0b1bf0c12aa529e79aa26e3c9e1080a7e9b2b1bd8f0",
+  "official_commit": "1d80dabeba431d03e08949acf7ac4f26925ebaf8",
+  "program": "d725dd96b42449ec3edf7bfcb9393a3bff4c051e6e0dc3e4a219aa61d043014c",
+  "scored_inputs": "dd7b72c0a6be553659b64e9daca0ecd169b71233c31d2601c7132ec3dce52276"
+}

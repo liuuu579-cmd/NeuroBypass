@@ -1,0 +1,320 @@
+{
+  "model": "facebook/opt-6.7b",
+  "layers": 32,
+  "skip": 7,
+  "paths": [
+    [
+      3,
+      6,
+      10,
+      14,
+      21,
+      25,
+      29
+    ],
+    [
+      2,
+      5,
+      7,
+      14,
+      21,
+      22,
+      29
+    ],
+    [
+      2,
+      5,
+      10,
+      14,
+      18,
+      22,
+      29
+    ],
+    [
+      2,
+      3,
+      7,
+      10,
+      14,
+      22,
+      29
+    ],
+    [
+      2,
+      5,
+      10,
+      15,
+      21,
+      22,
+      29
+    ],
+    [
+      2,
+      5,
+      10,
+      14,
+      17,
+      21,
+      29
+    ],
+    [
+      3,
+      5,
+      10,
+      14,
+      18,
+      25,
+      29
+    ],
+    [
+      2,
+      5,
+      10,
+      12,
+      14,
+      21,
+      29
+    ]
+  ],
+  "default": 0,
+  "params": 200718,
+  "selected_epochs": [
+    4,
+    1,
+    1
+  ],
+  "macro": {
+    "dense": 62.60963652180735,
+    "fixed": 58.122975232908665,
+    "dynamic": 58.72975900671957
+  },
+  "tasks": {
+    "arc_challenge": {
+      "n": 1172,
+      "metric": "acc_norm",
+      "accuracy": {
+        "dense": 34.8122866894198,
+        "fixed": 29.86348122866894,
+        "dynamic": 30.802047781569964
+      },
+      "dynamic_gain_pp": 0.9385665529010225,
+      "ci95": [
+        -0.5119453924914694,
+        2.4744027303754272
+      ],
+      "wins": 45,
+      "losses": 34,
+      "uses": [
+        433,
+        739,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "switches": 739,
+      "disagreements": 433,
+      "changed_answers": 135
+    },
+    "arc_easy": {
+      "n": 2376,
+      "metric": "acc",
+      "accuracy": {
+        "dense": 65.61447811447812,
+        "fixed": 60.05892255892255,
+        "dynamic": 61.86868686868687
+      },
+      "dynamic_gain_pp": 1.8097643097643186,
+      "ci95": [
+        0.631313131313135,
+        2.9461279461279517
+      ],
+      "wins": 119,
+      "losses": 76,
+      "uses": [
+        757,
+        1619,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "switches": 1619,
+      "disagreements": 757,
+      "changed_answers": 274
+    },
+    "boolq": {
+      "n": 3270,
+      "metric": "acc",
+      "accuracy": {
+        "dense": 66.14678899082568,
+        "fixed": 62.17125382262997,
+        "dynamic": 62.66055045871559
+      },
+      "dynamic_gain_pp": 0.48929663608561924,
+      "ci95": [
+        0.15290519877675735,
+        0.8562691131498426
+      ],
+      "wins": 25,
+      "losses": 9,
+      "uses": [
+        746,
+        2524,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "switches": 2524,
+      "disagreements": 746,
+      "changed_answers": 34
+    },
+    "hellaswag": {
+      "n": 10042,
+      "metric": "acc_norm",
+      "accuracy": {
+        "dense": 67.18781119298944,
+        "fixed": 61.2427803226449,
+        "dynamic": 61.183031268671584
+      },
+      "dynamic_gain_pp": -0.05974905397331298,
+      "ci95": [
+        -0.4481179047998367,
+        0.33857797251543786
+      ],
+      "wins": 203,
+      "losses": 209,
+      "uses": [
+        5085,
+        4957,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "switches": 4957,
+      "disagreements": 5085,
+      "changed_answers": 541
+    },
+    "piqa": {
+      "n": 1838,
+      "metric": "acc",
+      "accuracy": {
+        "dense": 76.38737758433079,
+        "fixed": 73.28618063112077,
+        "dynamic": 72.95973884657236
+      },
+      "dynamic_gain_pp": -0.32644178454840755,
+      "ci95": [
+        -1.4689880304679122,
+        0.8174646354733335
+      ],
+      "wins": 59,
+      "losses": 65,
+      "uses": [
+        337,
+        1501,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "switches": 1501,
+      "disagreements": 337,
+      "changed_answers": 124
+    },
+    "winogrande": {
+      "n": 1267,
+      "metric": "acc",
+      "accuracy": {
+        "dense": 65.50907655880032,
+        "fixed": 62.11523283346487,
+        "dynamic": 62.904498816101025
+      },
+      "dynamic_gain_pp": 0.7892659826361523,
+      "ci95": [
+        -0.39463299131807617,
+        1.9731649565903737
+      ],
+      "wins": 38,
+      "losses": 28,
+      "uses": [
+        985,
+        282,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "switches": 282,
+      "disagreements": 985,
+      "changed_answers": 66
+    }
+  },
+  "totals": {
+    "n": 19965,
+    "switches": 11622,
+    "wins": 489,
+    "losses": 421,
+    "changed_answers": 1174,
+    "disagreements": 8343
+  },
+  "routes": [
+    8343,
+    11622,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "gain_pp": 0.6067837738109034,
+  "ci95": [
+    0.17361392470458004,
+    1.035676863072384
+  ],
+  "checks": {
+    "dense": {
+      "checks": 6,
+      "agreed": 6,
+      "max_error_per_token": 0.004670143127441406
+    },
+    "compressed": {
+      "checks": 36,
+      "agreed": 35,
+      "max_error_per_token": 0.010260581970214844
+    }
+  },
+  "paper_ref": {
+    "venue": "ICML 2025 Table 3",
+    "dense": 62.51,
+    "pudding": 58.37
+  },
+  "sources": {
+    "tasks": "6644edf64a5293bd26adf85ed651f6d709b68aed9458756b0f8c611f87356507",
+    "search": "442c0826946f0296a281a3cbfa57535023ab80adcd1d290275c34c4913289a3e",
+    "fit": "792c67f33401b5c3d84ccff84ad2ea173f62e3486ea5e68d6ae02f32dfbcbb2d",
+    "report": "4b70864122125af6013c41b38f555bd452904a79c685aaeac2259dc6763ba4c7",
+    "eval": "c99641da1ffef4fb48439e0ec82882f9b446d34f2523d28fd2c36d9f90ad7285",
+    "raw": {
+      "stage57_dense_20261218_01/private_scores_0.jsonl": "40aef2a9b6300dd16af1326385094baeb4848d0c35865cd9300b064b87b986c4",
+      "stage57_comp_20261218_01/private_scores_2.jsonl": "3834165db7a2d50e48b8a57c1685ebc07f013d7d4499332f73b4ac9ff36752c4",
+      "stage57_comp_20261218_01/private_scores_0.jsonl": "9d7ca218eff6e63df32500d2ecdbb3968b69c99c1348061fb9ed224efe6ff3ec",
+      "stage57_comp_20261218_01/private_scores_1.jsonl": "18855cb61ead29cb92dc4d5804863506c724326074aa80b560d1a4df89ee587c"
+    }
+  }
+}
